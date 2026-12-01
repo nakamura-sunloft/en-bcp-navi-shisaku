@@ -4451,6 +4451,14 @@ function hzMapBox(){if(!A.hz_res)return '';if(!HZ_RELAY)return hzPub()?`<div dat
 XFIG.hzmap=()=>{if(!A.hz_res)return '';if(!HZ_RELAY)return hzPub()?`<div data-hzslot="plan">${hzSlotInner('plan')}</div>`:'';setTimeout(hzMapEnsure,0);return `<div data-hzslot="plan">${hzSlotInner('plan')}</div>`;};
 {const c=CARDS.find(x=>x.id==='c_hazard');if(c){const o=c.out;c.out=()=>{const r=o();if(r&&r[0]&&A.hz_res&&!r[0][3])r[0]=[r[0][0],r[0][1],r[0][2],'x:hzmap'];return r;};}}
 
+/* ===== 指で操作する端末（スマートフォン・タブレット）では、画面のほうから入力欄へ移らない（2026-12-01 ）=====
+   カードを開いたときなどに最初の入力欄へ自動で移ると、キーボードが出て画面の半分が隠れる。
+   キーボードは、入力欄を押したときだけ出るようにする。パソコン（マウス）では、前のとおり自動で移る。
+   押して選ぶもの（ラジオ・チェック・ボタン）へ移るのは、キーボードが出ないのでそのまま。 */
+let KB_TOUCH=()=>{try{return matchMedia('(pointer:coarse)').matches||(navigator.maxTouchPoints>0&&matchMedia('(hover:none)').matches);}catch(e){return false;}};
+(function(){const typing=el=>el.tagName==='TEXTAREA'||(el.tagName==='INPUT'&&!/^(radio|checkbox|button|submit|reset|range|file|color|image)$/i.test(el.type||'text'));
+ [HTMLInputElement,HTMLTextAreaElement].forEach(C=>{const f=C.prototype.focus;C.prototype.focus=function(o){if(KB_TOUCH()&&typing(this))return;return f.call(this,o);};});})();
+
 load();if(!lg())view={p:'login'};render();
 </script>
 </body>
