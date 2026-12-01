@@ -730,6 +730,64 @@ td .tcalc{padding:8px 4px}
 .hzerr{color:var(--later);background:var(--later-soft);border:1px solid var(--later-line);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:.95rem}
 @media(max-width:560px){.hzmap{padding:8px}.hzmap .seg{display:flex;width:100%}.hzmap .seg button{flex:1 1 0;padding:8px 6px}}
 @media print{.hzmap{break-inside:avoid;border-width:1px}}
+/*AD_DEMO_BEGIN*/
+/* 広告・買い物の見本（2026-12-01 夜から公開用の版にも入れる。外すときは組み立てに --no-ads） */
+.adlab{display:inline-block;font-size:.74rem;font-weight:700;line-height:1.5;padding:0 7px;border-radius:5px;border:1.5px solid var(--sub);color:var(--sub);background:var(--paper);white-space:nowrap}
+.adlab.shop{border-color:var(--accent);color:var(--later);background:var(--accent-soft)}
+.adsm{font:inherit;font-size:.72rem;font-weight:700;line-height:1.5;padding:0 8px;min-height:24px;border-radius:999px;border:1.5px dashed var(--sub);background:transparent;color:var(--sub);cursor:pointer;white-space:nowrap}
+.adhd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 8px}
+.adttl{font-size:.88rem;font-weight:700;color:var(--sub)}
+.adblk,.adban{margin:22px 0 0;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:transparent}
+.adrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.adcard,.adbanin{display:grid;grid-template-columns:44px 1fr;gap:10px 12px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px}
+.adcard .btn,.adbanin .btn{grid-column:2;justify-self:start}
+.adbanin{grid-template-columns:44px 1fr auto;align-items:center}
+.adbanin .btn{grid-column:auto;justify-self:end}
+.adic{width:44px;height:44px;border-radius:10px;background:var(--bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--sub)}
+.adic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.adtx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.adtx b{font-size:.98rem;line-height:1.45}
+.adco{font-size:.78rem;color:var(--sub);font-weight:700}
+.add{font-size:.88rem;line-height:1.6}
+.adbuy{margin:14px 0 0;padding:12px 14px;border:2px solid var(--accent);border-radius:12px;background:var(--accent-soft)}
+.adbuy p{margin:0 0 10px;font-size:.94rem;line-height:1.7}
+.adbuy p b{display:block}
+.kgbox .adsm{margin-left:6px}
+.shophd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.86rem;color:var(--sub);margin:0 0 6px}
+.shoplist{list-style:none;margin:0;padding:0}
+.shoplist li{display:grid;grid-template-columns:1fr auto 96px;gap:8px 14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.shopnm{display:flex;flex-direction:column;gap:2px;min-width:0;font-size:.92rem;line-height:1.55}
+.shopnm b{font-size:1rem}
+.shopq{display:inline-flex;align-items:center;gap:8px}
+.shopq b{min-width:2.2em;text-align:center;font-size:1.05rem}
+.shopq .btn{min-width:44px;min-height:44px;padding:0;font-size:1.2rem}
+.shopsub{text-align:right;font-weight:700;white-space:nowrap}
+.shoptot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0 6px;font-size:1rem}
+.shoptot b{font-size:1.35rem}
+.shopdone{display:flex;flex-direction:column;gap:4px;margin-top:8px;padding:12px 14px;border-radius:10px;background:var(--done-soft);border:1px solid var(--done);font-size:.92rem;line-height:1.7}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.ycard.adyc{border:1.5px solid var(--line);box-shadow:none}
+.ycard.adyc .yth.none{background:var(--bg);color:var(--sub)}
+.ycard.adyc .ytag{color:var(--sub)}
+.adband{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.86rem;font-weight:700;color:var(--sub);padding:0 0 10px;margin:0 0 12px;border-bottom:1px solid var(--line)}
+.adcta{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px 0 0;padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:.9rem}
+.adcta span{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 220px}
+.adsw{display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;margin:12px 0 0}
+.adsw .seg{display:inline-flex;width:auto;border:2px solid var(--main);border-radius:8px;overflow:hidden}
+.adsw .seg button{border:0;background:var(--paper);color:var(--main);padding:8px 18px;min-height:44px;font-size:.92rem;font-weight:700;cursor:pointer;font-family:inherit}
+.adsw .seg button.on{background:var(--main);color:var(--main-ink)}
+.adlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:14px}
+.adli{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.adli>b{font-size:1.05rem}
+.adk{font-size:.76rem;font-weight:700;color:var(--sub);border:1.5px dashed var(--sub);border-radius:999px;padding:0 9px}
+.adli dl{margin:2px 0 6px;font-size:.9rem;line-height:1.65}
+.adli dt{font-weight:700;color:var(--sub);font-size:.8rem;margin-top:4px}
+.adli dd{margin:0}
+.adli .btn{margin-top:auto}
+.adno{margin:0;padding-left:1.3em;font-size:.94rem;line-height:1.9}
+@media(max-width:560px){.shoplist li{grid-template-columns:1fr auto}.shopnm{grid-column:1/-1}.shopsub{text-align:right}.adbanin{grid-template-columns:44px 1fr}.adbanin .btn{grid-column:2;justify-self:start}}
+@media print{.adblk,.adban,.adbuy,.adsm,.adcta{display:none!important}}
+/*AD_DEMO_END*/
 </style>
 </head>
 <body>
@@ -4458,6 +4516,161 @@ XFIG.hzmap=()=>{if(!A.hz_res)return '';if(!HZ_RELAY)return hzPub()?`<div data-hz
 let KB_TOUCH=()=>{try{return matchMedia('(pointer:coarse)').matches||(navigator.maxTouchPoints>0&&matchMedia('(hover:none)').matches);}catch(e){return false;}};
 (function(){const typing=el=>el.tagName==='TEXTAREA'||(el.tagName==='INPUT'&&!/^(radio|checkbox|button|submit|reset|range|file|color|image)$/i.test(el.type||'text'));
  [HTMLInputElement,HTMLTextAreaElement].forEach(C=>{const f=C.prototype.focus;C.prototype.focus=function(o){if(KB_TOUCH()&&typing(this))return;return f.call(this,o);};});})();
+
+/*AD_DEMO_BEGIN*/
+/* ===== 広告・買い物の見本（2026-12-01 「このプロトタイプにどんな表現ができるかを試してみたい」）=====
+   2026-12-01 夜、「ぜんぶ公開しましょう」で、公開用の版（共有リンク・Web ページ）にも入れることにした。外すときは、組み立てに --no-ads を付ける。
+   店・会社・商品・値段は、どれも仮のもの。押しても、外へは何も送らない。 */
+let AD_ON=(()=>{try{return localStorage.getItem('bcp_ad_demo_on')!=='0';}catch(e){return true;}})();
+function adToggle(v){AD_ON=!!v;try{localStorage.setItem('bcp_ad_demo_on',v?'1':'0');}catch(e){}render(true);}
+const adDemo=()=>toast('見本です。実際には、何も送られません');
+const adLab=k=>`<span class="adlab">広告</span><button type="button" class="adsm" onclick="go({p:'adlab'})" aria-label="見本${k}の説明をひらく">見本 ${k}</button>`;
+const AD_IC={
+ box:'<path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/>',
+ bag:'<path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+ bolt:'<path d="M13 3L5 13h6l-1 8 8-10h-6z"/>',
+ drop:'<path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/>',
+ plus:'<rect x="4" y="6" width="16" height="13" rx="2"/><path d="M12 9.5v6M9 12.5h6M9 6V4h6v2"/>',
+ bed:'<path d="M3 18V8M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/>',
+ tool:'<path d="M14 6a4 4 0 0 0 5 5l-8 8a2.1 2.1 0 0 1-3-3z"/>',
+ phone:'<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>',
+ ppl:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.9.3 5 2.6 5 5.8"/>',
+ mask:'<path d="M5 9c4-2 10-2 14 0v4c-2 4-12 4-14 0z"/><path d="M5 10H3M19 10h2M9 12h6"/>',
+ loop:'<path d="M5 12a7 7 0 0 1 12-5l2 2M19 12a7 7 0 0 1-12 5l-2-2"/><path d="M19 5v4h-4M5 19v-4h4"/>'};
+const adIc=k=>`<span class="adic" aria-hidden="true"><svg viewBox="0 0 24 24">${AD_IC[k]||AD_IC.box}</svg></span>`;
+
+/* --- カードごとの広告（見本 C・E）。保険のカードには出さない --- */
+const AD_CARD={
+ c_bichiku:[{ic:'loop',co:'見本ショップ',t:'期限が近づくと、入れかえの分が届く定期便',d:'備蓄のリストの期限に合わせて、水と食べ物が届きます。古い分は、給食やおやつで使えます。',cta:'店で見る'}],
+ c_mochidashi:[{ic:'bag',co:'見本の会社 A',t:'園児10人分の持ち出しリュック',d:'保育者が背負える重さにまとめたセット。中身は、園のリストに合わせて入れかえられます。',cta:'店で見る'},{ic:'box',co:'見本の会社 B',t:'水と火に強い、書類のケース',d:'園児の名簿や引き渡しカードを、ぬらさずに持ち出せます。',cta:'店で見る'}],
+ c_k_bihin:[{ic:'mask',co:'見本の会社 C',t:'手袋・マスク・消毒液のまとめ買い',d:'園の人数から、1か月分の数を出して届けます。',cta:'店で見る'},{ic:'plus',co:'見本の会社 D',t:'吐いた物を片づけるセット',d:'1回分ずつ袋に入っているので、クラスごとに置けます。',cta:'店で見る'}],
+ c_lifeline:[{ic:'bolt',co:'見本の会社 E',t:'停電のときの、明かりと電源のセット',d:'保育室の数に合わせて、ランタンと持ち運べる電源を組み合わせます。',cta:'資料をもらう'},{ic:'drop',co:'見本の会社 F',t:'断水にそなえる、給水タンクと簡易トイレ',d:'園の人数と日数から、必要な数を見積もります。',cta:'資料をもらう'}],
+ c_tomari:[{ic:'bed',co:'見本の会社 G',t:'たためるマットと、園児用の毛布',d:'お昼寝の部屋にしまえる大きさ。泊まる人の見こみの数で見積もります。',cta:'店で見る'}],
+ c_kega:[{ic:'plus',co:'見本の会社 H',t:'園向けの救急セット',d:'保育室・園庭・散歩用の3つに分けて置けるセットです。',cta:'店で見る'},{ic:'ppl',co:'見本の会社 I',t:'園に出向く、救命の講習',d:'子どもへの応急手当てを、職員の研修として受けられます。',cta:'資料をもらう'}],
+ c_tatemono:[{ic:'tool',co:'見本の会社 J',t:'家具の固定と、ガラスの飛散防止の工事',d:'保育室を見て回り、止める場所と費用を出します。',cta:'資料をもらう'}],
+ c_anpi:[{ic:'phone',co:'見本の会社 K',t:'職員の安否確認サービス',d:'地震のとき、職員のスマートフォンに自動でたずねて、返事をまとめます。',cta:'資料をもらう'}],
+ c_hogosha:[{ic:'phone',co:'見本の会社 L',t:'保護者への一斉連絡アプリ',d:'休園やお迎えのお知らせを、まとめて送り、読んだかどうかもわかります。',cta:'資料をもらう'}],
+ c_kenshu:[{ic:'ppl',co:'見本の会社 M',t:'園に出向く、防災の研修と訓練の手伝い',d:'この計画書をもとに、園に合わせた訓練を組み立てます。',cta:'資料をもらう'}]};
+const adItem=a=>`<div class="adcard">${adIc(a.ic)}<span class="adtx"><span class="adco">${esc(a.co)}</span><b>${esc(a.t)}</b><span class="add">${esc(a.d)}</span></span><button type="button" class="btn sm" onclick="adDemo()">${esc(a.cta)}</button></div>`;
+/* 見本 C：カードの「計画書に入る文」の画面の下に、そのカードに関係する物・サービス */
+function adBlock(cid){const L=AD_CARD[cid];if(!AD_ON||!L)return '';
+ return `<aside class="adblk noprint" aria-label="広告"><div class="adhd">${adLab('C')}<span class="adttl">このカードに関係する物・サービス</span></div><div class="adrow">${L.map(adItem).join('')}</div></aside>`;}
+{const _r=respage;respage=function(){const h=_r();const b=adBlock(view.c)+(AD_ON&&view.c==='c_bichiku'?adBuyBox('res'):'');if(!b)return h;const i=h.lastIndexOf('<div class="qfoot');return i<0?h+b:h.slice(0,i)+b+h.slice(i);};}
+
+/* --- 見本 A・B：備蓄のリストから、買い物へ --- */
+const AD_GOODS=[
+ {re:/アレルギー/,nm:'アレルギーに対応したごはん（1食）',per:1,pu:'食',price:380},
+ {re:/水/,nm:'保存水 2リットル×6本（5年保存）',per:12,pu:'リットル',price:1200},
+ {re:/粉ミルク|ミルク/,nm:'粉ミルク スティック 13グラム×10本',per:130,pu:'グラム',price:600},
+ {re:/離乳食/,nm:'レトルトの離乳食（1食）',per:1,pu:'食',price:180},
+ {re:/食べ物|主食|ごはん/,nm:'水でもどせるごはん 50食セット（5年保存）',per:50,pu:'食',price:9800},
+ {re:/おしりふき/,nm:'おしりふき 80枚×3パック',per:3,pu:'パック',price:400},
+ {re:/おむつ/,nm:'紙おむつ 60枚入り',per:60,pu:'枚',price:1500},
+ {re:/トイレ/,nm:'簡易トイレ 100回分（固める薬と袋）',per:100,pu:'回分',price:7800},
+ {re:/毛布/,nm:'小さくたためる毛布（1枚）',per:1,pu:'枚',price:1800},
+ {re:/電池|ランタン|ライト/,nm:'LEDランタン（電池つき）',per:1,pu:'こ',price:2500}];
+const adGood=m=>AD_GOODS.find(g=>g.re.test(m||''));
+const AD_SAMPLE=[['飲み水',675,'リットル'],['食べ物（主食）',675,'食'],['おむつ',480,'枚'],['簡易トイレ（1回分の袋）',1125,'回分'],['毛布',75,'枚']];
+/* 買い物の一覧のもと：足りない数 → なければ必要な数 → どちらも出ていなければ見本の数 */
+function adCartSrc(mode){const R=T('s_list').filter(r=>String(r.mono||'').trim());const out=[];
+ if(mode==='kigen'){R.forEach(r=>itOf(r).filter(t=>/past|soon/.test(kgState(t.kigen))).forEach(t=>{const g=adGood(r.mono);if(g)out.push({mono:String(t.nm||'').trim()||r.mono,n:numOf(t.qty)||g.per,u:stkU(r)||g.pu,g,why:ymTxt(t.kigen)+(kgState(t.kigen)==='past'?'・切れています':' まで')});}));
+  if(out.length)return {L:out,src:'kigen'};
+  return {L:[['飲み水',120,'リットル','2027年2月 まで'],['食べ物（主食）',150,'食','2027年1月 まで']].map(([m,n,u,w])=>({mono:m,n,u,g:adGood(m),why:w})),src:'kigen-sample'};}
+ R.forEach(r=>{const x=stk('s_list',r),g=adGood(r.mono);if(!g||x.none||x.miss)return;if(x.short>0)out.push({mono:r.mono,n:x.short,u:stkU(r)||g.pu,g,why:'足りない数'});});
+ if(out.length)return {L:out,src:'list'};
+ return {L:AD_SAMPLE.map(([m,n,u])=>({mono:m,n,u,g:adGood(m),why:'見本の数'})),src:'sample'};}
+let AD_CART=null,AD_SENT=false;
+function adShop(mode){const S=adCartSrc(mode||'short');AD_CART={mode:mode||'short',src:S.src,L:S.L.map(o=>({...o,q:Math.max(1,Math.ceil(o.n/o.g.per))}))};AD_SENT=false;go({p:'shop',back:view});}
+function adQty(i,d){const o=AD_CART.L[i];o.q=Math.max(0,Math.min(999,o.q+d));render(true);}
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+function adBuyBox(where){const S=adCartSrc('short');const real=S.src==='list';
+ return `<div class="adbuy noprint"><div class="adhd"><span class="adlab shop">買い物</span><button type="button" class="adsm" onclick="go({p:'adlab'})" aria-label="見本Aの説明をひらく">見本 A</button></div>
+ <p><b>${real?`足りない物のうち、店にある物が ${S.L.length} つあります。`:'足りない物を、ここからまとめてたのめます。'}</b>${real?'「足りない数」を入れた買い物の一覧を作ります。数は、あとで直せます。':'リストに「足りない数」が出ると、その数で買い物の一覧を作ります。いまは、見本の数で見られます。'}</p>
+ <button type="button" class="btn" onclick="adShop('short')">${real?'足りない物の買い物の一覧を見る':'買い物の一覧を見る（見本の数）'}</button></div>`;}
+{const _s=stkSum;stkSum=function(id){const h=_s(id);return AD_ON&&id==='s_list'?h+adBuyBox('q'):h;};}
+{const _k=kigenBox;kigenBox=function(){const h=_k();if(!AD_ON||!h)return h;const i=h.lastIndexOf('</div>');
+ return h.slice(0,i)+` <button type="button" class="btn sm" onclick="adShop('kigen')">入れかえる分をたのむ</button><button type="button" class="adsm" onclick="go({p:'adlab'})" aria-label="見本Bの説明をひらく">見本 B</button></div>`;};}
+function adShopPage(){if(!AD_CART)adShopInit();const C=AD_CART;const kg=C.mode==='kigen';const tot=C.L.reduce((s,o)=>s+o.q*o.g.price,0);
+ const note=C.src==='list'?'備蓄のリストの「足りない数」から、買う数を入れてあります。':C.src==='kigen'?'備蓄のリストで、期限が切れた・近い物を入れてあります。':C.src==='kigen-sample'?'期限が近い物がまだないので、見本の物で出しています。':'備蓄のリストに「足りない数」がまだ出ていないので、見本の数（子ども60人・職員15人・3日分）で出しています。';
+ return `<div class="qhead"><button type="button" class="btn ghost sm" onclick="goBack()">← もとの画面へもどる</button></div>
+ <h1>${kg?'入れかえる物を、まとめてたのむ':'足りない物を、まとめてたのむ'}</h1>
+ <p class="muted">${note}数は、＋と−で直せます。</p>
+ <div class="box shop">
+ <div class="shophd"><span class="adlab shop">買い物</span><span>見本ショップ（仮の店です。商品と値段も、仮のものです）</span></div>
+ <ul class="shoplist">${C.L.map((o,i)=>`<li><span class="shopnm"><b>${esc(o.mono)}</b><span class="muted sm">${esc(o.why)}：${fmtN(o.n)} ${esc(o.u)}</span><span>${esc(o.g.nm)}　<span class="muted sm">1つ ${yen(o.g.price)}</span></span></span>
+  <span class="shopq" role="group" aria-label="${esc(o.mono)}の数"><button type="button" class="btn sm" onclick="adQty(${i},-1)" aria-label="1つへらす"${o.q<=0?' disabled':''}>−</button><b>${o.q}</b><button type="button" class="btn sm" onclick="adQty(${i},1)" aria-label="1つふやす">＋</button></span>
+  <span class="shopsub">${yen(o.q*o.g.price)}</span></li>`).join('')}</ul>
+ <div class="shoptot"><span>合計（仮の値段）</span><b>${yen(tot)}</b></div>
+ ${AD_SENT?`<div class="shopdone" role="status"><b>見積をたのみました（見本）</b><span>本番では、園のメールに見積書が届きます。請求書での支払いにも対応する想定です。届いたら、備蓄のリストの「中身」に数と期限を入れます。</span></div>`
+ :`<p class="muted sm">「見積をたのむ」を押したときだけ、物の名前と数が店に送られる想定です。園の人数や、ほかの答えは送りません。</p>
+ <div class="row"><span class="spacer"></span><button type="button" class="btn pri" onclick="AD_SENT=true;render(true);adDemo()"${tot?'':' disabled'}>この内容で見積をたのむ</button></div>`}
+ </div>`;}
+function adShopInit(){const S=adCartSrc('short');AD_CART={mode:'short',src:S.src,L:S.L.map(o=>({...o,q:Math.max(1,Math.ceil(o.n/o.g.per))}))};AD_SENT=false;}
+
+/* --- 見本 D：読みものの一覧に入る、記事広告 --- */
+const ADCOLS=[
+ {id:'ad_rolling',cat:'sonae',co:'見本ショップ',min:2,t:'期限切れをなくす。給食で食べながら入れかえる備蓄',lead:'「気づいたら期限が切れていた」をなくすには、しまい込まずに、ふだんから使って買い足します。',card:'c_bichiku',cta:'入れかえの定期便を見る',
+  body:[['p','備蓄の食べ物は、買ったあとがたいへんです。倉庫の奥にしまうと、期限を見るのは年に1回の点検のときだけになり、気づいたときには切れています。捨てるのも、買い直すのも、手間とお金がかかります。'],
+   ['h','使った分だけ、買い足す'],
+   ['p','そこで、期限が近い物から給食やおやつで使い、使った分だけ新しく買い足します。倉庫の中身はいつも新しく、子どもたちは、災害のときに食べる物の味を知っておけます。'],
+   ['p','見本ショップの定期便は、園の備蓄のリストに入っている期限をもとに、入れかえの時期が近づいた物だけを届けます。届く前に、数を園で直せます。'],
+   ['pt','防災の日のおやつを、備蓄のごはんにする。月に1回、期限の近い物を給食の1品にする。年間の行事に入れておくと、続けやすくなります。','園での使い方の例'],
+   ['p','まずは、いまの備蓄のリストで、期限が1年以内の物を数えるところから始められます。']]},
+ {id:'ad_anpi',cat:'hito',co:'見本の会社 K',min:2,t:'「全員に電話」をやめた園。安否の確認が10分で終わるまで',lead:'地震のあと、主任が職員ひとりひとりに電話をかける。つながらない人が、いちばん心配な人です。',card:'c_anpi',cta:'資料をもらう',
+  body:[['p','職員の安否を電話で確かめると、人数が多い園ほど時間がかかります。電話がこみ合う時間は、つながらないことも多くなります。'],
+   ['h','たずねるのを、自動にする'],
+   ['p','見本の会社 K のサービスは、大きな地震のときに、職員のスマートフォンへ自動でたずねます。職員は「無事」「けが」「出られる」を押すだけ。園長と主任の画面に、返事がまとまります。'],
+   ['pt','返事がない人だけに、電話をかけます。連絡の順番は、計画書の「職員の安否確認」で決めたとおりに入れておけます。','園での使い方の例'],
+   ['p','職員の数に合わせた料金です。くわしくは、資料をごらんください。']]}];
+const adYCard=a=>`<button class="ycard adyc" onclick="YFROM=null;go({p:'adcol',id:'${a.id}'})"><span class="yth none" aria-hidden="true">${BOOK}</span><span class="ytx"><span class="ytag"><span class="adlab">広告</span><span class="dt">提供：${esc(a.co)}</span><span class="dt">約${a.min}分</span></span><span class="nm">${esc(a.t)}</span><span class="ld">${esc(a.lead)}</span></span></button>`;
+{const _c=colList;colList=function(){const h=_c();if(!AD_ON||YQ.trim())return h;
+ if(YCAT){const L=ADCOLS.filter(a=>a.cat===YCAT);const k='<div class="ylist">';return L.length&&h.startsWith(k)?h.replace(/<\/div>$/,L.map(adYCard).join('')+'</div>'):h;}
+ let o=h;ADCOLS.forEach(a=>{const key=`<section class="ch"><h2>${esc(CCAT[a.cat])}</h2><div class="ylist">`;const i=o.indexOf(key);if(i<0)return;const end=o.indexOf('</div></section>',i);let p=i+key.length;
+  for(let k=0;k<2;k++){const e=o.indexOf('</button>',p);if(e<0||e>end)break;p=e+9;}
+  o=o.slice(0,p)+adYCard(a)+o.slice(p);});return o;};}
+function adColPage(){const a=ADCOLS.find(x=>x.id===view.id);if(!a)return yomupage();const k=CARDS.find(c=>c.id===a.card);
+ return `<div class="qhead"><button class="btn ghost sm" onclick="go({p:'yomu'})">← 読みものの一覧へ</button></div>
+ <article class="box ycol adcol"><div class="adband"><span class="adlab">広告</span><span>提供：${esc(a.co)}</span><button type="button" class="adsm" onclick="go({p:'adlab'})" aria-label="見本Dの説明をひらく">見本 D</button></div>
+ <h1>${esc(a.t)}</h1><p class="ylead">${esc(a.lead)}</p>
+ ${colBody(a)}
+ <div class="adcta noprint"><span><b>${esc(a.co)}</b>この記事でしょうかいした物・サービスです。</span><button type="button" class="btn pri" onclick="adDemo()">${esc(a.cta)}</button></div>
+ ${k?`<div class="ysec"><b>園で決めること（つくる）</b><div class="ybtns"><button class="btn" onclick="startCard('${k.id}')">カード「${esc(k.title)}」をひらく</button></div></div>`:''}
+ <p class="muted" style="font-size:.82rem;margin-top:14px">この記事は広告です。内容は、広告を出した会社が用意しました。監修を受けた読みものとは、別のものです。</p></article>`;}
+
+/* --- 見本 E：読みものの終わりに、関係する広告を1つ --- */
+function adBanner(a,k,ttl){return `<aside class="adban noprint" aria-label="広告"><div class="adhd">${adLab(k)}${ttl?`<span class="adttl">${esc(ttl)}</span>`:''}</div><div class="adbanin">${adIc(a.ic)}<span class="adtx"><span class="adco">${esc(a.co)}</span><b>${esc(a.t)}</b><span class="add">${esc(a.d)}</span></span><button type="button" class="btn sm" onclick="adDemo()">${esc(a.cta)}</button></div></aside>`;}
+{const _c=colpage;colpage=function(){const h=_c();if(!AD_ON)return h;const c=colOf(view.id);if(!c)return h;const cid=(c.cards||[]).find(x=>AD_CARD[x]);if(!cid)return h;
+ const b=adBanner(AD_CARD[cid][0],'E','この読みものに関係する物・サービス');const k='<h2 class="h2s" style="margin-top:22px">つぎに読む</h2>';const i=h.indexOf(k);return i<0?h+b:h.slice(0,i)+b+h.slice(i);};}
+
+/* --- 見本 F：ホームの下に、内容と関係なく出る広告（新聞の「純広告」にあたる） --- */
+const AD_PURE={ic:'ppl',co:'見本の会社 N',t:'園の先生のための、防災セミナー（オンライン・無料）',d:'計画書を作ったあとの「訓練のしかた」を、1時間で。',cta:'申しこみの画面を見る'};
+{const _h=home;home=function(){const h=_h();return AD_ON?h+adBanner(AD_PURE,'F',''):h;};}
+
+/* --- 見本の一覧 --- */
+const AD_LIST=[
+ ['A','備蓄のリストから、買い物へ','「備蓄」の3ページ目、「いまのまとめ」の下。カードの「計画書に入る文」の画面にも出ます。','人数と日数から出た「足りない数」を、そのまま買う数に入れます。広告というより、買い足す手間をへらす機能です。',"openQ('c_bichiku','s_list')",'備蓄のリストを見る'],
+ ['B','期限が近い物の、入れかえ','ホームの「期限が切れた・近い備蓄」の箱。リストに期限を入れると出ます。','期限が近い物だけを入れた買い物の一覧。毎年くり返す買い物になります。',"adShop('kigen')",'入れかえの買い物を見る'],
+ ['C','カードに関係する広告','カードの「計画書に入る文」の画面の下。10枚のカードに入れてあります。','答え終わったあとに、そのカードの物・サービスを2つまで。質問に答えている途中には出しません。',"go({p:'res',c:'c_lifeline'})",'「停電・断水・ガス」で見る'],
+ ['D','読みものの中の、記事広告','「読む」の一覧の「そなえ」「人と体制」に1本ずつ。','ほかの読みものと同じ形で並び、「広告」と会社の名前を出します。本文の終わりに、関係するカードへの入口があります。',"go({p:'adcol',id:'ad_rolling'})",'記事広告を読む'],
+ ['E','読みものの終わりの広告','関係するカードがある読みもの（23本）の、本文のあと。','読みものの内容に近い広告を、1つだけ。',"go({p:'col',id:'lifeline'})",'読みもので見る'],
+ ['F','内容と関係なく出る広告','ホームのいちばん下。','新聞の純広告にあたる、横長の広告です。セミナーの案内など。',"go({p:'home'});setTimeout(()=>window.scrollTo(0,document.body.scrollHeight),60)",'ホームの下を見る']];
+function adLabPage(){return `<div class="qhead"><button type="button" class="btn ghost sm" onclick="go({p:'set'})">← 設定へ</button></div>
+ <h1>広告・買い物の見本</h1>
+ <p class="muted">どんな見せ方ができるかを試すための見本です。店・会社・商品・値段は、どれも仮のもので、押しても何も送られません。採り入れるかどうかは、これから決めます。</p>
+ <div class="box adsw"><b>見本を画面に出す</b><div class="seg" role="group" aria-label="見本を画面に出す"><button type="button" class="${AD_ON?'on':''}" aria-pressed="${AD_ON}" onclick="adToggle(true)">出す</button><button type="button" class="${AD_ON?'':'on'}" aria-pressed="${!AD_ON}" onclick="adToggle(false)">出さない</button></div><span class="muted sm">「出さない」にすると、広告のない、もとの画面とくらべられます。</span></div>
+ <div class="adlist">${AD_LIST.map(([k,t,w,d,f,b])=>`<div class="box adli"><span class="adk">見本 ${k}</span><b>${esc(t)}</b><dl><dt>出る場所</dt><dd>${esc(w)}</dd><dt>見せ方</dt><dd>${esc(d)}</dd></dl><button type="button" class="btn" onclick="${f}"${AD_ON?'':' disabled'}>${esc(b)}</button></div>`).join('')}</div>
+ <h2 class="h2s" style="margin-top:22px">広告を出していない場所（案）</h2>
+ <ul class="adno"><li>「いざというとき」の画面</li><li>計画書と、その印刷</li><li>質問に答えている途中の画面（見本 A の買い物の入口は、備蓄のリストにだけ出ます）</li><li>カード「保険と、お金の備え」</li><li>訓練の画面</li></ul>
+ <h2 class="h2s" style="margin-top:22px">まだ作っていない見せ方</h2>
+ <ul class="adno"><li>ぼうさい先生（相談）の答えの中で、物・サービスをしょうかいする</li><li>園の場所や人数に合わせて、広告を出し分ける</li><li>メールや LINE のお知らせの中に入れる広告</li><li>買い物のあと、届いた数を備蓄のリストに自動で入れる</li></ul>`;}
+{const _s=setpage;setpage=function(){const h=_s();const k='<button class="scene" onclick="lg(false);go({p:\'login\'})">';const i=h.indexOf(k);if(i<0)return h;
+ return h.slice(0,i)+`<button class="scene" onclick="go({p:'adlab'})"><span class="when">見本</span><span class="nm">広告・買い物の見本</span><span class="muted sm">6つの見せ方の一覧／出す・出さないの切りかえ</span></button>`+h.slice(i);};}
+
+/* --- 画面を足す：買い物・記事広告・見本の一覧 --- */
+{const _r=render;render=function(nf){const X={shop:adShopPage,adcol:adColPage,adlab:adLabPage}[view.p];if(!X)return _r(nf);nav();document.getElementById('app').innerHTML=X();};}
+{const _n=nav;nav=function(){_n();const m={adcol:'yomu',adlab:'set',shop:'home'}[view.p];if(!m)return;
+ document.querySelectorAll('#nav button,#navset button').forEach(b=>{const on=(b.getAttribute('onclick')||'').includes("p:'"+m+"'");b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});};}
+/*AD_DEMO_END*/
 
 load();if(!lg())view={p:'login'};render();
 </script>
