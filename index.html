@@ -730,6 +730,86 @@ td .tcalc{padding:8px 4px}
 .hzerr{color:var(--later);background:var(--later-soft);border:1px solid var(--later-line);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:.95rem}
 @media(max-width:560px){.hzmap{padding:8px}.hzmap .seg{display:flex;width:100%}.hzmap .seg button{flex:1 1 0;padding:8px 6px}}
 @media print{.hzmap{break-inside:avoid;border-width:1px}}
+/* ===== 訓練（毎月の避難訓練）2026-12-02 ===== */
+.hk .chip.on{border-color:var(--main);background:var(--main-soft);font-weight:700}
+.hk .chip.on::before{content:"✓ "}
+.hk .chip.ka.on{border-color:var(--later-line);background:var(--later-soft);color:var(--later)}
+.hkbox{margin:0 0 16px}
+.hknow{border:2px solid var(--main);margin:12px 0 20px}
+.hknow .h2s{margin-bottom:6px}
+.hkhead{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:0 0 10px}
+.hklist{display:flex;flex-direction:column;gap:8px;margin:0 0 12px}
+.hkrow .hkgo{grid-column:4}
+.hkrow{display:grid;grid-template-columns:4.6em minmax(0,1fr) auto 1em;gap:10px;align-items:center;text-align:left;background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:60px;cursor:pointer;font:inherit;color:var(--ink);width:100%}
+.hkrow.cur{border-color:var(--main)}
+.hkrow.fresh{outline:3px solid var(--done);outline-offset:2px}
+.hkm{font-weight:700;font-size:1.05rem;display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.hkcur{font-size:.72rem;font-weight:700;color:var(--main-ink);background:var(--main);border-radius:10px;padding:0 8px}
+.hkx{display:flex;flex-direction:column;gap:2px;min-width:0;overflow-wrap:anywhere}
+.hkst{font-size:.82rem;font-weight:700;white-space:nowrap;border-radius:20px;padding:2px 10px;border:2px solid var(--line);color:var(--sub);background:var(--paper)}
+.hkst.plan,.hkst.part{border-color:var(--main);color:var(--main)}
+.hkst.done{border-color:var(--later-line);color:var(--later)}
+.hkst.fin{border-color:var(--done);color:var(--done)}
+.hkgo{color:var(--sub);font-size:1.2rem}
+.hksteps{display:flex;gap:6px;margin:8px 0 16px}
+.hksteps button{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border:2px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer;padding:4px 6px;line-height:1.3}
+.hksteps button.on{border-color:var(--main);background:var(--main-soft);font-weight:700}
+.hkn{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--line);font-size:.85rem;font-weight:700;flex:none}
+.hksteps button.on .hkn{background:var(--main);color:var(--main-ink)}
+.hkform{margin:0 0 16px}
+.hkform .field>label,.hkform .flab{font-weight:700}
+.hkform .field input{max-width:320px;font-size:16px}
+.hkform .field input.wide{max-width:560px}
+.hkform textarea{font-size:16px}
+.hknums{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.hknums label{display:inline-flex;align-items:center;gap:6px}
+.hkform .field input.hknum{width:5em;max-width:5em;text-align:right}
+.hksw{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.hkswv{font-weight:700;font-size:1.2rem;min-width:6em}
+.hkq{border-top:1px solid var(--line);padding:10px 0}
+.hkq p{margin:0 0 2px;font-weight:500}
+.hkk{margin:0;display:grid;grid-template-columns:minmax(10em,auto) minmax(0,1fr);gap:8px 14px;align-items:baseline}
+.hkk dt{font-weight:700;color:var(--sub);font-size:.9rem}
+.hkk dd{margin:0;overflow-wrap:anywhere}
+.hkprev{border-left:6px solid var(--accent)}
+.hktags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px;padding:0;list-style:none}
+.hktags li{border:2px dashed var(--line);border-radius:20px;padding:2px 12px;font-size:.9rem}
+.hkbars{list-style:none;margin:10px 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.hkbars li{display:grid;grid-template-columns:3em minmax(0,1fr) 5.6em;gap:2px 8px;align-items:center}
+.hkbm{font-weight:700}
+.hkbt{background:var(--line);border-radius:6px;height:14px;overflow:hidden}
+.hkbt i{display:block;height:100%;background:var(--main);border-radius:6px}
+.hkbv{font-weight:700;font-size:.9rem;text-align:right;white-space:nowrap}
+.hkbs{grid-column:2/4}
+.hkrule{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.hktw{overflow-x:auto;border:2px solid var(--line);border-radius:10px;background:var(--paper)}
+.hktbl{border-collapse:collapse;min-width:980px;width:100%;font-size:.88rem}
+.hktbl th,.hktbl td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.hktbl thead th{background:var(--main-soft);white-space:nowrap}
+.hktbl tbody th{white-space:nowrap}
+.hktbl th:nth-child(2){min-width:7.5em}.hktbl th:nth-child(3){min-width:12em}.hktbl th:nth-child(4){min-width:8em}.hktbl th:nth-child(5){min-width:9em}.hktbl th:nth-child(6){min-width:13em}.hktbl th:nth-child(11){min-width:15em}
+@media (max-width:640px){
+ .hkrow{grid-template-columns:3.4em minmax(0,1fr) 1em;row-gap:6px}
+ .hkrow .hkm{grid-column:1;grid-row:1/3}.hkrow .hkx{grid-column:2;grid-row:1}.hkrow .hkst{grid-column:2;grid-row:2;justify-self:start}.hkrow .hkgo{grid-column:3;grid-row:1/3}
+ .hksteps button{flex-direction:column;gap:2px;font-size:.85rem;padding:6px 2px}
+ .hkk{grid-template-columns:1fr;gap:2px}.hkk dd{margin-bottom:8px}
+}
+/* ===== 訓練の読み物（その月におすすめの訓練）2026-12-02 ===== */
+.hkykick{margin:0 0 2px;font-size:.85rem;font-weight:700;color:var(--main)}
+.hkyt{margin:0 0 6px;font-size:1.1rem;font-weight:700;line-height:1.5}
+.hkyb{border-left:6px solid var(--main)}
+.hky p{margin:0 0 10px;line-height:1.9}
+.hky>p:last-child,.hkyi>p:last-child{margin-bottom:0}
+.hkyi{border-top:1px solid var(--line);padding:12px 0}
+.hky .h2s+.hkyi{border-top:0;padding-top:0}
+.hkyi:last-child{padding-bottom:0}
+.hky .hkyw{font-weight:700;margin-bottom:4px}
+.hky .hkyd{font-weight:700;color:var(--sub);font-size:.9rem;margin-bottom:2px}
+.hky .hkyq{background:var(--main-soft);border-radius:10px;padding:8px 12px}
+.hkya{border-top:1px solid var(--line);padding:12px 0}
+.hkya:last-child{padding-bottom:0}
+.hky .hkyn{font-weight:700;margin:0 0 8px}
+.hkyl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 12px}
 /*AD_DEMO_BEGIN*/
 /* 広告・買い物の見本（2026-12-01 夜から公開用の版にも入れる。外すときは組み立てに --no-ads） */
 .adlab{display:inline-block;font-size:.74rem;font-weight:700;line-height:1.5;padding:0 7px;border-radius:5px;border:1.5px solid var(--sub);color:var(--sub);background:var(--paper);white-space:nowrap}
@@ -2508,13 +2588,15 @@ function auditpage(){const total=CARDS.length,dn=doneCount(),lv=lastVer(),D=chan
  <ol class="aulist">
  ${row(dn===total&&!lt,'計画書を作っている',`${dn} / ${total} 枚できました${lt?`。あとで確かめるものが ${lt} 件あります`:''}`,dn<total||lt?`<button class="lnk" onclick="go({p:'home'})">つくる画面へ</button>`:'')}
  ${row(!!lv&&!D.length,'計画書を版として残している',lv?`いまは第${lv.n}版（${esc(ymd(lv.date))}）${D.length?`。そのあと ${D.length} か所変わっていて、まだ版にしていません`:''}`:'まだ版にしていません',!lv||D.length?`<button class="lnk" onclick="go({p:'plan',v:'ver',mk:1})">第${(lv?lv.n:0)+1}版にする</button>`:'')}
- ${row(!!lastTr,'研修・訓練をしている',lastTr?`訓練の記録 ${TR.length} 回。いちばん新しいのは ${esc(lastTr.date)}`:'訓練の記録がまだありません',`<button class="lnk" onclick="go({p:'kun'})">訓練へ</button>`)}
+ ${row(!!lastTr,'研修をしている',lastTr?`研修の記録 ${TR.length} 回。いちばん新しいのは ${esc(lastTr.date)}`:'研修の記録がまだありません',`<button class="lnk" onclick="go({p:'kun'})">研修へ</button>`)}
+ ${hkAudit(row)}
  ${row(lv?ds<=365:false,'定期的に見直している',lv?`最後に版にした日から ${ds} 日。1年に1回は見直して、版にしておくと安心です（回数の決まりは自治体に確認）`:'版にした記録がありません',lv&&ds>335?`<button class="lnk" onclick="go({p:'plan',v:'ver'})">版の履歴へ</button>`:'')}
  ${row(null,'職員に知らせている','この試作では記録していません。本番では、職員が計画書を読んだ日を残す案があります')}
  </ol>
  <h2 class="h2s" style="margin-top:18px">聞かれたときに出すもの</h2>
  <div class="scenes"><button class="scene" onclick="go({p:'plan',v:'prt',fr:'mh'})"><span class="when">計画書</span><span class="nm">提出用（国のひな形の並び）</span><span class="muted sm">印刷・PDF・Word（本番）</span></button>
- <button class="scene" onclick="go({p:'kun'})"><span class="when">研修・訓練</span><span class="nm">訓練の記録</span><span class="muted sm">日付・お題・園の答え・話し合いのメモ</span></button>
+ <button class="scene" onclick="go({p:'kun'})"><span class="when">研修</span><span class="nm">研修の記録</span><span class="muted sm">日付・お題・園の答え・話し合いのメモ</span></button>
+ <button class="scene" onclick="go({p:'hk',v:'tbl'})"><span class="when">訓練</span><span class="nm">避難訓練の記録（1年分の表）</span><span class="muted sm">日付・想定・人数・かかった時間・次に直すこと</span></button>
  <button class="scene" onclick="go({p:'plan',v:'ver'})"><span class="when">見直し</span><span class="nm">版の履歴（改訂の記録）</span><span class="muted sm">いつ・だれが・何を変えたか</span></button></div>
  <p class="muted sm" style="margin-top:14px">監査で見る項目・書類は、市や県ごとに違います。この画面は目安です（園の市の資料で確かめてください）。</p>`;}
 /* ホームページ用のバッジ */
@@ -2543,21 +2625,21 @@ const DRILLS=[
  {id:'d3',s:'hoiku',no:'03',cat:'大雨・台風',min:15,t:'保育中に避難指示、どう動くか',situ:()=>`雨が朝から強く降り続いています。子どもたちは保育室にいて、0歳児クラスは午前寝の最中です。`,look:['だれが子どもを連れて、だれが園に残るか','0歳児をどう移すか（避難車・おんぶ）','保護者への知らせと、お迎えの場所'],q:()=>`保育中の10時です。${city()}が「避難指示」を出しました。外はまだ歩けます。どうしますか。`,opts:()=>['避難先へ移る','2階以上で待つ','お迎えを待つ'],ans:()=>A.r_d_shiji==='避難先へ移る'?'避難先へ移る':A.r_d_shiji&&A.r_d_shiji.startsWith('2階')?'2階以上で待つ':null,card:'c_hoikuchu'}
 ];
 function kunpage(){const d=DRILLS.find(x=>x.id===view.d);
- if(!d)return `<h1>訓練</h1><p class="muted">カードを1枚えらび、職員みんなで読んで話し合ってください。答えると、計画書で決めたことと見比べます。</p>
- <p class="safe" style="font-weight:500">いまのカードは<b>サンプル</b>です。防災の専門家が作る訓練カードに入れかえる予定です（カードの中身・枚数は作成中）。</p>
+ if(!d)return `<h1>研修</h1><p class="muted">カードを1枚えらび、職員みんなで読んで話し合ってください。答えると、計画書で決めたことと見比べます。</p>
+ <p class="safe" style="font-weight:500">いまのカードは<b>サンプル</b>です。防災の専門家が作るカードに入れかえる予定です（カードの中身・枚数は作成中）。</p>
  <div class="scenes">${DRILLS.map((x,k)=>{const last=TR.filter(r=>r.d===x.id).slice(-1)[0];return `<button class="scene dcard" onclick="go({p:'kun',d:'${x.id}'})"><span class="dc-top"><span class="dc-no">No.${x.no}</span><span>${esc(x.cat)}・約${x.min}分</span></span><span class="when">${esc(SCENES.find(s=>s.id===x.s).sub)}</span><span class="nm">${esc(x.t)}</span><span class="muted" style="font-size:.82rem">${last?`前回 ${esc(last.date)}：${last.ok===true?'計画書と同じ':last.ok===false?'計画書と違う':'計画書が未記入'}`:'まだ'}</span></button>`;}).join('')}<div class="scene dcard off"><span class="dc-top"><span class="dc-no">No.04〜</span><span>地震・感染症など</span></span><span class="nm">作成中</span><span class="muted sm">専門家のカードが届いたら、ここに並びます</span></div></div>
- <h2 class="h2s" style="margin-top:22px">訓練の記録</h2>${TR.length?`<ul class="log">${TR.slice().reverse().map(r=>`<li><b>${esc(r.date)}</b> No.${esc((DRILLS.find(x=>x.id===r.d)||{}).no)}：${esc(r.pick)}（${r.ok===true?'計画書と同じ':r.ok===false?'計画書と違う':'計画書が未記入'}）${r.memo?`<br><span class="muted">気づいたこと：${esc(r.memo)}</span>`:''}${(r.memos||[]).map(m=>`<br><span class="muted">・${esc(m.who||'名前なし')}：${esc(m.x)}</span>`).join('')}</li>`).join('')}</ul>`:'<p class="muted">まだ記録はありません。</p>'}`;
+ <h2 class="h2s" style="margin-top:22px">研修の記録</h2>${TR.length?`<ul class="log">${TR.slice().reverse().map(r=>`<li><b>${esc(r.date)}</b> No.${esc((DRILLS.find(x=>x.id===r.d)||{}).no)}：${esc(r.pick)}（${r.ok===true?'計画書と同じ':r.ok===false?'計画書と違う':'計画書が未記入'}）${r.memo?`<br><span class="muted">気づいたこと：${esc(r.memo)}</span>`:''}${(r.memos||[]).map(m=>`<br><span class="muted">・${esc(m.who||'名前なし')}：${esc(m.x)}</span>`).join('')}</li>`).join('')}</ul>`:'<p class="muted">まだ記録はありません。</p>'}`;
  const ans=d.ans(),pk=view.pk;const ok=pk==null?null:ans==null?null:pk===ans;
  return `<div class="qhead"><button class="btn ghost sm" onclick="go({p:'kun'})">← お題の一覧へ</button></div>
  <div class="dface"><div class="dc-band"><span class="dc-no">No.${d.no}</span><span>${esc(d.cat)}・約${d.min}分</span><span class="spacer"></span><span class="sm">サンプル</span></div><div class="dc-body"><h2>${esc(d.t)}</h2><p class="dc-l">状況</p><p>${esc(d.situ())}</p><p class="dc-l">お題</p><p class="drillq">${esc(d.q())}</p></div></div><div class="box" style="margin-top:12px"><p class="h2s">話し合って、園の答えを選ぶ</p>
  <div class="opts" role="radiogroup">${d.opts().map(o=>`<label class="opt${pk===o?' sel':''}"><input type="radio" name="dr" ${pk===o?'checked':''} ${pk!=null?'disabled':''} onchange="go({p:'kun',d:'${d.id}',pk:this.value})" value="${esc(o)}"><span>${esc(o)}</span></label>`).join('')}</div>
- ${pk!=null?`<div class="kai" style="margin-top:14px"><b>${ans==null?'計画書では、まだ決めていません':ok?'✔ 計画書と同じです':'計画書とは違います'}</b>${ans==null?'訓練で話し合ったことをもとに、計画書で決めておきましょう。':`計画書の決めごと：${esc(ans)}`}${ok===false?'<br>どちらがよいか話し合い、計画書を直すか、職員に周知し直してください。':''}</div>
+ ${pk!=null?`<div class="kai" style="margin-top:14px"><b>${ans==null?'計画書では、まだ決めていません':ok?'✔ 計画書と同じです':'計画書とは違います'}</b>${ans==null?'研修で話し合ったことをもとに、計画書で決めておきましょう。':`計画書の決めごと：${esc(ans)}`}${ok===false?'<br>どちらがよいか話し合い、計画書を直すか、職員に周知し直してください。':''}</div>
  <p class="dc-l" style="margin-top:14px">ふりかえり（話し合えたか確かめる）</p><ul class="look">${d.look.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
  <div class="qfoot"><button class="btn" onclick="startCard('${d.card}')">計画書を開く</button><span class="spacer"></span><button class="btn pri" onclick="saveTr()">記録して一覧へ</button></div>`:''}</div>
  <div style="margin-top:12px">${memoBox('kun_'+d.id,'話し合いのメモ（職員メモ）','話し合いで出た意見や気づいたことを、だれでも書けます。「記録して一覧へ」で、この回の記録にまとまります。','例：避難車の置き場所を知らない職員がいた')}</div>${drillLinks(d.id)}`;}
 function saveTr(){const d=DRILLS.find(x=>x.id===view.d);const ans=d.ans();const n=new Date();
  const ML=(MEMO['kun_'+d.id]||[]).filter(m=>!m.done);ML.forEach(m=>{m.done=1;});
- TR.push({d:d.id,pick:view.pk,ok:ans==null?null:view.pk===ans,memo:'',memos:ML.map(m=>({who:m.who,x:m.x})),date:`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`});save();go({p:'kun'});toast('訓練を記録しました');}
+ TR.push({d:d.id,pick:view.pk,ok:ans==null?null:view.pk===ans,memo:'',memos:ML.map(m=>({who:m.who,x:m.x})),date:`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`});save();go({p:'kun'});toast('研修を記録しました');}
 
 /* ===== 入口・契約・LINE（試作。入力はどこにも送らない。料金は例） ===== */
 const PRICE='年額 50,000円（例。税込・税抜と最終の価格は未定）';
@@ -2584,7 +2666,7 @@ function signuppage(){const st=view.st||1;const step=`<ol class="stepper">${SU.m
   <label class="fl">園の種類<select class="txt"><option>認可保育所</option><option>認定こども園</option><option>幼稚園</option><option>小規模保育</option><option>そのほか</option></select></label><label class="fl">所在地<input class="txt" value="静岡県焼津市（見本）"></label>
   <label class="fl">担当の方のお名前<input class="txt" value="（見本）"></label><label class="fl">メールアドレス<input class="txt" type="email" value="sakura-hoikuen@example.jp"></label></div>
   <p class="muted sm">本番では、このメールに確認のメールを送り、パスワードを決めてもらいます。</p>${nx(2,'つぎへ →')}`;
- if(st===2)b=`<h1 class="h1s">プラン</h1><label class="opt sel plan"><input type="radio" checked><span><b>1園ごとの年間の契約</b><br>${PRICE}<br><span class="muted sm">契約中は、いつでも計画書を直せます。訓練・いざというとき・先生への相談も使えます。1年ごとに更新します。</span></span></label>
+ if(st===2)b=`<h1 class="h1s">プラン</h1><label class="opt sel plan"><input type="radio" checked><span><b>1園ごとの年間の契約</b><br>${PRICE}<br><span class="muted sm">契約中は、いつでも計画書を直せます。研修・訓練・いざというとき・先生への相談も使えます。1年ごとに更新します。</span></span></label>
   <p class="muted sm">法人で複数の園があるときは、園ごとに契約します（まとめて申し込む画面は本番で用意）。</p>${nx(3,'つぎへ →')}`;
  if(st===3)b=`<h1 class="h1s">支払い方法</h1>
   <label class="opt sel"><input type="radio" name="pm" checked><span><b>クレジットカード</b><br><span class="muted sm">カードの番号は、決済サービスの画面で入れます。園のBCPナビにはカードの番号は残りません。</span></span></label>
@@ -2596,10 +2678,10 @@ function signuppage(){const st=view.st||1;const step=`<ol class="stepper">${SU.m
  if(st===5)return `<div class="auth"><div class="box"><h1 class="h1s">お申し込みを受け付けました</h1><p>登録のメールに、領収書とはじめ方の案内を送ります。${DEMO}</p><button class="btn pri wide" onclick="lg(true);go({p:'home'})">はじめる</button></div></div>`;
  return `<div class="auth wide2"><div class="logo big">園の<span>BCP</span>ナビ</div>${step}<div class="box">${b}</div><p class="muted sm center">${DEMO}</p></div>`;}
 function setpage(){return `<h1>設定</h1><div class="scenes">
- <button class="scene" onclick="go({p:'audit'})"><span class="when">行政の確認に備える</span><span class="nm">監査の準備</span><span class="muted sm">作成・訓練・見直しがそろっているか／出すもの</span></button>
+ <button class="scene" onclick="go({p:'audit'})"><span class="when">行政の確認に備える</span><span class="nm">監査の準備</span><span class="muted sm">作成・研修と訓練・見直しがそろっているか／出すもの</span></button>
  <button class="scene" onclick="go({p:'badge'})"><span class="when">保護者に知らせる</span><span class="nm">ホームページ用のバッジ</span><span class="muted sm">BCP の作成日・見直し日を園のホームページに</span></button>
  <button class="scene" onclick="go({p:'bill'})"><span class="when">お金の手続き</span><span class="nm">契約とお支払い</span><span class="muted sm">プラン・更新日・領収書・解約</span></button>
- <button class="scene" onclick="go({p:'line'})"><span class="when">お知らせ</span><span class="nm">LINE とつなぐ</span><span class="muted sm">訓練のお題・いざというときの知らせ・先生への相談</span></button>
+ <button class="scene" onclick="go({p:'line'})"><span class="when">お知らせ</span><span class="nm">LINE とつなぐ</span><span class="muted sm">研修のお題・いざというときの知らせ・先生への相談</span></button>
  <button class="scene" onclick="lg(false);go({p:'login'})"><span class="when">アカウント</span><span class="nm">ログアウト</span></button></div>`;}
 function billpage(){const cx=view.cx;
  return `<div class="qhead"><button class="btn ghost sm" onclick="go({p:'set'})">← 設定へ</button></div><h1>契約とお支払い</h1><p class="muted sm">（見本の内容です）</p>
@@ -2607,14 +2689,14 @@ function billpage(){const cx=view.cx;
  <h2 class="h2s" style="margin-top:18px">領収書</h2><div class="box"><table class="tbl"><tr><th>日付</th><th>内容</th><th>金額</th><th></th></tr><tr><td>2026-12-01（見本）</td><td>年間の契約</td><td>50,000円（例）</td><td><button class="lnk" onclick="toast('本番では PDF をダウンロードします')">PDF</button></td></tr></table><p class="muted sm">宛名を指定して出し直せます（本番）。</p></div>
  <h2 class="h2s" style="margin-top:18px">解約</h2><div class="box">${cx?`<p><b>解約を予約しました（見本）。</b>2027年11月30日まで使えます。</p><p class="flag">▲ 契約が切れると、計画書の画面は見られなくなり、園のデータは削除されます。いまのうちに「計画書」の印刷用から PDF・Word で手元に保存してください。</p><button class="btn" onclick="go({p:'bill'})">解約の予約をやめる</button>`:`<p class="muted">解約は、つぎの更新日に効きます。それまでは使えます。</p><button class="btn" onclick="go({p:'bill',cx:1})">解約を予約する</button>`}</div>`;}
 function lineMsgs(k){const c=city();const s=SCENES.find(x=>x.id==='hoiku');const d=DRILLS[new Date().getMonth()%DRILLS.length];
- if(k==='kun')return [['in',`【今月の訓練のお題】\n${d.q()}\n職員のみんなで話し合って、園のBCPナビの「訓練」で答えてください。`],['in','（ボタン）訓練を開く']];
+ if(k==='kun')return [['in',`【今月の研修のお題】\n${d.q()}\n職員のみんなで話し合って、園のBCPナビの「研修」で答えてください。`],['in','（ボタン）研修を開く']];
  if(k==='now')return [['in',`【いざというとき】${c}が「避難指示」を出しました（見本）。\n園で決めたこと：\n`+s.todo().slice(0,3).map((x,i)=>`${i+1}. ${x.t} → ${x.d}`).join('\n')],['in','（ボタン）いざというときを開く　／　先生に様子を伝える'],['in',SAFE]];
  return [['me','10時。避難指示が出た。外はまだ歩けます'],['in',planAnswer('保育中 避難指示')]];}
 function linepage(){const k=view.k||'kun';
  return `<div class="qhead"><button class="btn ghost sm" onclick="go({p:'set'})">← 設定へ</button></div><h1>LINE とつなぐ（デモ）</h1>
- <p class="muted">園の公式アカウントを職員が友だちに入れると、訓練のお題やいざというときの知らせが LINE に届き、LINE から先生に様子を伝えられます。<b>画面はイメージです。実際の LINE の画面とは違います。</b></p>
+ <p class="muted">園の公式アカウントを職員が友だちに入れると、研修のお題やいざというときの知らせが LINE に届き、LINE から先生に様子を伝えられます。<b>画面はイメージです。実際の LINE の画面とは違います。</b></p>
  <div class="linewrap"><div><h2 class="h2s">つなぎ方（3つ）</h2><ol class="todo"><li><b>園長がこの画面で連携を始める</b><div>園ごとの公式アカウントにつなぎます（本番）</div></li><li><b>職員に QR コードを見せる</b><div class="qr" aria-label="QRコードの見本">QR（見本）</div></li><li><b>職員が友だちに追加し、園の合言葉を送る</b><div>合言葉で、どの園の職員かを見分けます</div></li></ol>
- <h2 class="h2s" style="margin-top:16px">届くものを見る</h2><div class="toc" role="tablist"><button class="${k==='kun'?'on':''}" onclick="go({p:'line',k:'kun'})">毎月の訓練のお題</button><button class="${k==='now'?'on':''}" onclick="go({p:'line',k:'now'})">避難の情報が出たとき</button><button class="${k==='ask'?'on':''}" onclick="go({p:'line',k:'ask'})">先生に様子を伝える</button></div></div>
+ <h2 class="h2s" style="margin-top:16px">届くものを見る</h2><div class="toc" role="tablist"><button class="${k==='kun'?'on':''}" onclick="go({p:'line',k:'kun'})">毎月の研修のお題</button><button class="${k==='now'?'on':''}" onclick="go({p:'line',k:'now'})">避難の情報が出たとき</button><button class="${k==='ask'?'on':''}" onclick="go({p:'line',k:'ask'})">先生に様子を伝える</button></div></div>
  <div class="phone" aria-label="スマホの画面のイメージ"><div class="ph-h">園のBCPナビ（さくら保育園）</div><div class="ph-b">${lineMsgs(k).map(([w,t])=>`<div class="pm ${w}">${esc(t).replace(/\n/g,'<br>')}</div>`).join('')}</div><div class="ph-in">メッセージを入力</div></div></div>`;}
 
 /* ===== ぼうさい先生（仮称）: 試作のため定型の答え。本番は監修した内容と公的な情報をもとに生成AIが答える ===== */
@@ -3626,7 +3708,7 @@ const okv=s=>s&&!/まだ決めていない|わからない|ほかの場所/.test
    {k:'kids',lab:'子ども（人）',t:'num',sz:'s3'},{k:'staff',lab:'職員（人）',t:'num',sz:'s3'},{k:'ratio',lab:'職員1人あたりの子ども（自動で出ます）',t:'calc'},{k:'boss',lab:'この時間帯に指示を出す人（役職）'}],
   jkDraft,
   {g:2,sub:'その時間に園にいる、おおよその数でかまいません。わからない所は、空けたまま進めます',
-   why:'災害は、時間を選びません。朝の受け入れや夕方のお迎え、延長の時間は、子どもも職員も日中より少なく、園長や主任がいないことがあります。同じ地震や大雨でも、職員1人で見る子どもの数と、だれが指示を出すかが、時間帯で変わります。\nここで入れた数は、「いざというとき」の画面に「いまの時間帯」として出ます。訓練でも、時間帯を選んでためせます。',
+   why:'災害は、時間を選びません。朝の受け入れや夕方のお迎え、延長の時間は、子どもも職員も日中より少なく、園長や主任がいないことがあります。同じ地震や大雨でも、職員1人で見る子どもの数と、だれが指示を出すかが、時間帯で変わります。\nここで入れた数は、「いざというとき」の画面に「いまの時間帯」として出ます。研修でも、時間帯を選んでためせます。',
    tb:{stack:true,calc:r=>jkCalc(r),sum:jkSum,view:jkView,pcols:[{k:'lab',lab:'時間帯'},{k:'kidsT',lab:'子ども'},{k:'staffT',lab:'職員'},{k:'ratioT',lab:'職員1人あたりの子ども'},{k:'boss',lab:'指示を出す人'}]}}));
  wrapOut('c_kihon',r=>r.concat([['時間帯ごとの人数と、指示を出す人',tblLine('en_jikan','時間帯ごとの子ども・職員の数と、その時間に指示を出す人は、次の表のとおりとする。')+(()=>{const w=jkWeak();return w?`職員1人あたりの子どもがいちばん多いのは「${w.r.nm}」の時間帯で、この時間帯を想定した訓練をおこなう。`:'';})(),HMAP['園の概要'],'t:en_jikan']]));
 
@@ -4250,15 +4332,16 @@ const pageName=pg=>{const t=String(val(pg[0].q)||'');return t.length>18?t.slice(
  const a=h.indexOf('<div class="steps"');if(a<0)return h;const b=h.indexOf('</div>',a)+6;return h.slice(0,a)+tabs+h.slice(b);};}
 
 /* --- いちばん上のメニューを作りかえる（2026-12-01：6つが同じ形で並んでいたのを、役わりで分ける）。
-   仕事の流れの順のタブ（つくる→計画書→訓練→読む）＝「いまいる場所」を下線で示す／「いざというとき」は色を変えて右はし／「設定」は上の段の右。
+   仕事の流れの順のタブ（つくる→計画書→研修→訓練→読む。2026-12-02 に「訓練」を「研修」と「訓練」に分けた）＝「いまいる場所」を下線で示す／「いざというとき」は色を変えて右はし／「設定」は上の段の右。
    スマートフォンの幅では、上の段に「いざというとき」と「設定」、下の段にタブ4つ --- */
 const NIC={pen:'<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',doc:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>',
  ppl:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.2c2.6.5 4.5 2.9 4.5 5.8"/>',
  book:'<path d="M4 5c2.5-1 5.5-1 8 1 2.5-2 5.5-2 8-1v13c-2.5-1-5.5-1-8 1-2.5-2-5.5-2-8-1z"/><path d="M12 6v13"/>',
+ flag:'<path d="M6 21V4"/><path d="M6 5h11l-2.5 3.5L17 12H6"/>',
  warn:'<path d="M12 4l9 16H3z"/><path d="M12 10v5M12 17.4v.2"/>',
  gear:'<circle cx="12" cy="12" r="8" stroke-width="3" stroke-dasharray="3.3 2.98"/><circle cx="12" cy="12" r="5.6"/><circle cx="12" cy="12" r="1.8"/>'};
 const navSec=()=>{const p=view.p,b=view.back&&view.back.p;
- if(['yomu','col','dic'].includes(p))return 'yomu';if(p==='plan'||p==='kun'||p==='now')return p;
+ if(['yomu','col','dic'].includes(p))return 'yomu';if(p==='plan'||p==='kun'||p==='hk'||p==='now')return p;
  if(['set','bill','line','audit','badge','acct'].includes(p))return 'set';
  if(['map','hy','oshi','link','higai'].includes(p))return b==='now'?'now':b==='plan'?'plan':'home';
  return 'home';};
@@ -4266,7 +4349,7 @@ nav=function(){const out=view.p==='login'||view.p==='signup';document.body.class
  const n=document.getElementById('nav'),s=document.getElementById('navset');if(out){n.innerHTML='';if(s)s.innerHTML='';return;}
  const cur=navSec();const b=(p,t,ic,cls)=>`<button type="button" class="${cls||''}${cur===p?' on':''}"${cur===p?' aria-current="page"':''} onclick="go({p:'${p}'})"><svg viewBox="0 0 24 24" aria-hidden="true">${NIC[ic]}</svg><span>${t}</span></button>`;
  n.setAttribute('role','navigation');n.setAttribute('aria-label','メニュー');
- n.innerHTML=b('home','つくる','pen')+b('plan','計画書','doc')+b('kun','訓練','ppl')+b('yomu','読む','book')+b('now','いざというとき','warn','em');
+ n.innerHTML=b('home','つくる','pen')+b('plan','計画書','doc')+b('kun','研修','ppl')+b('hk','訓練','flag')+b('yomu','読む','book')+b('now','いざというとき','warn','em');
  if(s)s.innerHTML=b('set','設定','gear');};
 
 /* --- 「計画づくりの道すじ」の図を押せるようにする（2026-12-01）: 章の箱＝その章のカードの並びへ／「計画書にする」＝計画書／「訓練で試して、直す」＝訓練 --- */
@@ -4276,7 +4359,7 @@ function goCh(i){const far=view.p!=='home';if(far)go({p:'home'});const s=[...doc
  const hit=(x,y,w,hh,lab,js,on)=>`<text x="${x+w-9}" y="${y+hh/2+6}" font-size="17" text-anchor="middle" class="fg-go${on?' w':''}" aria-hidden="true">›</text><g class="fg-hit" role="button" tabindex="0" aria-label="${esc(lab)}" onclick="${js}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();${js}}"><rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="10"/></g>`;
  const B=[[16,48,118],[155,48,175],[353,48,231],[24,156,156],[219,156,156],[414,156,156],[194,255,206]];
  const add=`<text x="584" y="27" font-size="13" text-anchor="end" class="fg-s">箱を押すと、そこへ行けます</text>`+B.map(([x,y,w],i)=>P[i]?hit(x,y,w,58,`${P[i].no}${P[i].name}のカードへ行く（${P[i].done} / ${P[i].total} 枚）`,`goCh(${i})`,P[i].total>0&&P[i].done===P[i].total):'').join('')+
-  hit(221,337,152,42,'計画書を見る',"go({p:'plan'})")+hit(403,337,177,42,'訓練へ行く',"go({p:'kun'})");
+  hit(221,337,152,42,'計画書を見る',"go({p:'plan'})")+hit(403,337,177,42,'訓練へ行く',"go({p:'hk'})");
  return h.replace('role="img"','role="group"').replace('</svg>',add+'</svg>');};}
 
 /* --- 「これから取り組むこと」を「あとで確かめるもの」と分ける（2026-12-01）。
@@ -4436,7 +4519,7 @@ const jkLine=()=>{const r=jkCur();if(!r)return '';const k=numOf(r.kids),s=numOf(
 /* 訓練：どの時間帯に起きたことにするかを選ぶと、状況に、そのときの人数と指示を出す人が入る */
 {const _k=kunpage;kunpage=function(){const h=_k();if(!DRILLS.find(x=>x.id===view.d))return h;const R=jkRows();
  const pick=R.length?`<div class="jkpick noprint"><label>どの時間帯に起きたことにしますか<select onchange="KJK=this.value===''?null:+this.value;keepY(()=>render(true))">${jkPick(0,KJK,'決めない')}</select></label></div>`
-  :`<div class="jkpick noprint"><span class="muted sm">「園の基本」で時間帯ごとの人数を入れると、時間帯を選んで訓練できます</span><button type="button" class="btn sm ghost" onclick="openQ('c_kihon','en_jikan')">時間帯ごとの人数を入れる</button></div>`;
+  :`<div class="jkpick noprint"><span class="muted sm">「園の基本」で時間帯ごとの人数を入れると、時間帯を選んで研修できます</span><button type="button" class="btn sm ghost" onclick="openQ('c_kihon','en_jikan')">時間帯ごとの人数を入れる</button></div>`;
  const r=KJK!=null&&R[KJK];const k=r&&numOf(r.kids),s=r&&numOf(r.staff),b=r&&String(r.boss||'').trim();
  const situ=r?`<p class="jk-situ">起きたのは「${esc(jkLabel(r))}」の時間帯。園にいるのは、子ども ${k!=null?fmtN(k)+' 人':'（数はまだ入っていません）'}・職員 ${s!=null?fmtN(s)+' 人':'（数はまだ入っていません）'}。指示を出す人は、${b?esc(b):'まだ決まっていません'}。</p>`:'';
  return h.replace('<div class="dface">',pick+'<div class="dface">').replace('<p class="dc-l">お題</p>',situ+'<p class="dc-l">お題</p>');};}
@@ -4461,7 +4544,7 @@ function michiNarrow(){const P=chProg();if(P.length!==7)return '';
  b+=chap(0,12,W-24)+gap()+chap(1,12,W-24)+gap()+chap(2,12,W-24)+gap();
  const gy=y;y+=30;let inner='';[3,4,5].forEach((i,k)=>{inner+=chap(i,24,W-48);y+=k<2?8:0;});y+=12;
  b+=`<rect x="12" y="${gy}" width="${W-24}" height="${y-gy}" rx="12" class="fg-grp"/>`+fT(W/2,gy+20,'この３つは、どれから答えてもよい','fg-t',13,'middle')+inner;
- b+=gap()+chap(6,12,W-24)+gap()+goal('計画書にする','計画書を見る',"go({p:'plan'})")+gap()+goal('訓練で試して、直す','訓練へ行く',"go({p:'kun'})");
+ b+=gap()+chap(6,12,W-24)+gap()+goal('計画書にする','計画書を見る',"go({p:'plan'})")+gap()+goal('訓練で試して、直す','訓練へ行く',"go({p:'hk'})");
  const cap='計画づくりの道すじ（答えから作った図）';
  return `<figure class="fig fig-narrow"><svg viewBox="0 0 ${W} ${y+10}" role="group" aria-label="${esc(cap)}">${b}</svg><figcaption>${esc(cap)}</figcaption></figure>`;}
 {const _w=FIG.michisuji;if(_w)FIG.michisuji=()=>{const w=_w();if(!w||w.indexOf('<figure class="fig">')!==0)return w;let n='';try{n=michiNarrow();}catch(e){n='';}
@@ -4676,17 +4759,17 @@ function kGroupBox(d){const n=view.gm,G=view.gp||[],O=d.opts(),done=!!view.gs;co
  <ol class="ksteps"><li>班で話し合う</li><li>班ごとに、答えを1つ選ぶ</li><li>順番に、選んだ理由を発表する</li><li>計画書と見比べる</li></ol>
  <label class="kgn">班の数<select ${done?'disabled':''} onchange="kMode(+this.value)">${KGOPT.map(k=>`<option value="${k}"${k===n?' selected':''}>${k}つ</option>`).join('')}</select></label>
  ${Array.from({length:n},(_,i)=>`<fieldset class="kg"><legend>${i+1}班の答え</legend><div class="opts">${O.map(o=>`<label class="opt${G[i]===o?' sel':''}"><input type="radio" name="kg${i}" ${G[i]===o?'checked':''} ${done?'disabled':''} onchange="kgPick(${i},this.value)" value="${esc(o)}"><span>${esc(o)}</span></label>`).join('')}</div></fieldset>`).join('')}
- ${done?`<div class="kai" style="margin-top:14px"><b>${ans==null?'計画書では、まだ決めていません':kgOk(d,G)?'✔ どの班も、計画書と同じです':'計画書と違う班があります'}</b>${ans==null?'訓練で話し合ったことをもとに、計画書で決めておきましょう。':`計画書の決めごと：${esc(d.plan?d.plan():ans)}`}${ans!=null&&!kgOk(d,G)?'<br>理由を聞き合い、計画書を直すか、職員に周知し直してください。':''}</div>
+ ${done?`<div class="kai" style="margin-top:14px"><b>${ans==null?'計画書では、まだ決めていません':kgOk(d,G)?'✔ どの班も、計画書と同じです':'計画書と違う班があります'}</b>${ans==null?'研修で話し合ったことをもとに、計画書で決めておきましょう。':`計画書の決めごと：${esc(d.plan?d.plan():ans)}`}${ans!=null&&!kgOk(d,G)?'<br>理由を聞き合い、計画書を直すか、職員に周知し直してください。':''}</div>
  <ul class="kgres">${G.map((p,i)=>`<li><b>${i+1}班</b><span>${esc(p)}</span>${ans==null?'':`<span class="${p===ans?'kok':'kng'}">${p===ans?'計画書と同じ':'計画書と違う'}</span>`}</li>`).join('')}</ul>
  ${same?'':'<p class="kwake">班で答えが分かれました。理由を聞き合って、園としてどちらにするかを決めましょう。</p>'}
  ${kAfter(d)}`
  :`<div class="qfoot"><span class="muted sm">${left?`あと ${left} つの班が、まだ選んでいません`:'どの班も選びました'}</span><span class="spacer"></span><button class="btn pri" onclick="kgShow()"${left?' disabled':''}>計画書と見比べる</button></div>`}</div>`;}
 {const _k=kunpage;kunpage=function(){let h=_k();const d=DRILLS.find(x=>x.id===view.d);
  if(!d){ /* 一覧 */
-  h=h.replace('職員みんなで読んで話し合ってください。答えると、計画書で決めたことと見比べます。','職員みんなで読んで話し合ってください。答えると、計画書で決めたことと見比べます。班に分かれて話し合い、発表する進め方も選べます。話し合ったあとは、体を動かして確かめます。')
+  h=h.replace('職員みんなで読んで話し合ってください。答えると、計画書で決めたことと見比べます。','職員みんなで読んで話し合ってください。答えると、計画書で決めたことと見比べます。班に分かれて話し合い、発表する進め方も選べます。話し合ったあとは、体を動かして確かめます。毎月の避難訓練の計画と記録は「訓練」です。')
    .replace('<span class="dc-no">No.04〜</span><span>地震・感染症など</span>','<span class="dc-no">No.14〜</span><span>感染症など</span>');
   DRILLS.forEach(x=>{if(x.when)h=h.replace(`<span class="when">${esc(SCENES.find(s=>s.id===x.s).sub)}</span><span class="nm">${esc(x.t)}</span>`,`<span class="when">${esc(x.when)}</span><span class="nm">${esc(x.t)}</span>`);});
-  const k='<h2 class="h2s" style="margin-top:22px">訓練の記録</h2>';const i=h.indexOf(k);if(i<0)return h;
+  const k='<h2 class="h2s" style="margin-top:22px">研修の記録</h2>';const i=h.indexOf(k);if(i<0)return h;
   return h.slice(0,i)+k+(TR.length?`<ul class="log">${TR.slice().reverse().map(r=>`<li><b>${esc(r.date)}</b> No.${esc((DRILLS.find(x=>x.id===r.d)||{}).no)}：${esc(r.pick)}（${kTrWord(r)}${r.act?'・体を動かす訓練もした':''}）${r.memo?`<br><span class="muted">気づいたこと：${esc(r.memo)}</span>`:''}${(r.memos||[]).map(m=>`<br><span class="muted">・${esc(m.who||'名前なし')}：${esc(m.x)}</span>`).join('')}</li>`).join('')}</ul>`:'<p class="muted">まだ記録はありません。</p>');}
  /* 1枚のカード */
  const kA='<div class="box" style="margin-top:12px"><p class="h2s">話し合って、園の答えを選ぶ</p>';const a=h.indexOf(kA);const t=h.indexOf('<div style="margin-top:12px"><section class="memo box"');if(a<0||t<0)return h;
@@ -4706,6 +4789,354 @@ function kGroupBox(d){const n=view.gm,G=view.gp||[],O=d.opts(),done=!!view.gs;co
 /* お題に関係する読みもの：お題に付いていなければ、同じカードに関係する読みものを出す */
 {const _d=drillLinks;drillLinks=function(did){const h=_d(did);if(h)return h;const d=DRILLS.find(x=>x.id===did);if(!d)return h;const L=COLS.filter(c=>(c.cards||[]).includes(d.card)).slice(0,3);
  return L.length?`<div class="box" style="margin-top:12px"><p class="h2s">このお題に関係する読みもの</p><p class="muted" style="font-size:.86rem;margin:0 0 6px">話し合いの前でも、あとでも読めます。</p><div class="kai-more" style="margin-top:4px">${L.map(c=>`<button class="btn sm" onclick="openCol('${c.id}')">${BOOK}${esc(c.t)}</button>`).join('')}</div></div>`:'';};}
+
+/* ===== 訓練：毎月の避難訓練（計画 → 当日の記録 → 振り返り）2026-12-02 =====
+   いままでの「訓練」（カードで話し合う）は「研修」に名前を変え、このページを「訓練」にした。
+   項目は、国の決まり・指針と、自治体の手引きに共通する項目をもとに決めた（調べたことは 2026-12-02_避難訓練の決まりと事例の調査.md）。
+   文・見本の年間計画は書き下ろし（仮・監修前）。かかった時間の目安（何分以内）は、出典が見つからないので出さない。
+   試作では、このブラウザにだけ残す（KEY+'_hk'）。1か月に1件。 */
+const HKKEY=KEY+'_hk';let HK={recs:{}},HKMSG='',HKSW=null,HKDEL=false;
+function loadHk(){try{const s=JSON.parse(localStorage.getItem(HKKEY)||'{}');HK={recs:(s&&s.recs)||{}};}catch(e){HK={recs:{}};}}
+const saveHk=()=>putLS(HKKEY,HK);
+{const _l=load;load=function(){_l();loadHk();};}
+{const _r=render;render=function(nf){if(view.p==='hk'){nav();document.getElementById('app').innerHTML=hkpage();return;}_r(nf);};}
+
+const HKSOU=['火事','地震','地震と津波','大雨・川の水があふれる','土砂くずれ','そのほか'];
+const HKBA=['午前の活動中','昼寝中','食事・おやつ中','朝の受け入れの時間','夕方・延長保育の時間','土曜日（人が少ない日）','園庭で遊んでいるとき','散歩・園の外','プール・水遊び中'];
+const HKSHI=['子どもにも職員にも知らせておく','職員にだけ知らせておく','だれにも知らせずに行う'];
+const HKSHO=['知らせた','これから知らせる','確かめていない'];
+const HKTEN=['晴れ','くもり','雨','雪'];
+const HKKEGA=['なかった','あった'];
+const HKAIZU=['非常ベル','放送','声で知らせた','笛・ハンドベル'];
+const HK3=[['ok','よくできた'],['ka','課題あり'],['na','今回はしていない']];
+const HKOPT={sou:HKSOU,ba:HKBA,shi:HKSHI,sho:HKSHO,ten:HKTEN,kega:HKKEGA};
+const HKADD=[['shoka','消火の訓練（消火器の場所と使い方）'],['tsuho','119番の通報の練習'],['hiki','保護者への引き渡し'],['renraku','保護者への連絡を、実際に送ってみる'],['shobo','消防署に来てもらう'],['dai2','第2の避難場所まで移る'],['fuzai','指示を出す人がいない想定で行う'],['fushin','不審な人が来たときの動き'],['kyukyu','救急の手当て（心肺蘇生・AED など）']];
+const HKADDN=Object.fromEntries(HKADD);
+const HKCHK=[['aizu','合図や指示は、みんなに伝わったか'],['mi','子どもは、身を守る動きができたか'],['yaku','職員は、自分の役割どおりに動けたか'],['ninzu','人数の確かめは、もれなくできたか'],['michi','逃げ道と避難場所は、安全に使えたか'],['chiisai','0〜2歳の子や、手助けの要る子を、無理なく移せたか'],['mochi','持ち出す物を、持って出られたか'],['sukunai','職員が少ないときでも、同じように動けそうか']];
+const HKCHKADD={shoka:'消火器の場所と使い方を、確かめられたか',tsuho:'119番で伝えることを、落ち着いて言えたか',hiki:'引き渡す相手を確かめて、記録できたか',renraku:'保護者への連絡は、届いたか',shobo:'消防署の人から言われたことを、書きとめたか',dai2:'第2の避難場所まで、無理なく移れたか',fuzai:'指示を出す人がいなくても、代わりの人が動けたか',fushin:'不審な人が来たときの合図と動きを、確かめられたか',kyukyu:'救急の手当ての手順を、確かめられたか'};
+const HKSETPH={'火事':'例：調理室から火が出た','地震':'例：大きな揺れが1分つづいた','地震と津波':'例：大きな揺れのあと、大津波警報が出た','大雨・川の水があふれる':'例：「高齢者等避難」が出た','土砂くずれ':'例：土砂災害警戒情報が出た','そのほか':'例：となりの建物からガスのにおいがする'};
+const HKSTW={none:'まだ',part:'計画のとちゅう',plan:'計画ずみ',done:'当日の記録まで',fin:'振り返りまで'};
+
+const hkFyNow=()=>{const t=today();const y=+t.slice(0,4),m=+t.slice(5,7);return m>=4?y:y-1;};
+const hkFy=()=>view.y||hkFyNow();
+const hkMonths=fy=>[4,5,6,7,8,9,10,11,12,1,2,3].map(m=>`${m>=4?fy:fy+1}-${String(m).padStart(2,'0')}`);
+const hkMn=m=>+m.slice(5,7)+'月';
+const hkNowM=()=>today().slice(0,7);
+const hkSt=r=>!r?'none':r.fOk?'fin':r.dOk?'done':r.pOk?'plan':'part';
+const hkAdd=r=>(r&&r.add)||['shoka'];
+const hkDay=d=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(d||''))return '';const [y,m,dd]=d.split('-').map(Number);return `${m}月${dd}日（${'日月火水木金土'[new Date(y,m-1,dd).getDay()]}）`;};
+const hkSec=r=>(numOf(r&&r.min)||0)*60+(numOf(r&&r.sec)||0);
+const hkTime=r=>{const s=hkSec(r);return s>0?`${Math.floor(s/60)}分${s%60?s%60+'秒':''}`:'';};
+const hkLine=r=>[r.sou?r.sou+(r.set?`（${r.set}）`:''):'',r.ba||'',r.shi||''].filter(Boolean).join('・');
+const hkR=()=>HK.recs[view.m]||(HK.recs[view.m]={});
+const hkV=o=>{const v={p:'hk'};if(view.y)v.y=view.y;return Object.assign(v,o||{});};
+const hkPrev=m=>{const y=+m.slice(0,4),n=+m.slice(5,7);return n===1?`${y-1}-12`:`${y}-${String(n-1).padStart(2,'0')}`;};
+
+function hkSet(k,v){hkR()[k]=v;saveHk();}
+function hkPick(k,i){const r=hkR(),v=HKOPT[k][i];r[k]=r[k]===v?'':v;saveHk();keepY(()=>render(true));}
+function hkTog(k,key){const r=hkR();const a=(k==='add'?hkAdd(r):k==='did'?(r.did||hkAdd(r)):(r[k]||[])).slice();const i=a.indexOf(key);if(i>=0)a.splice(i,1);else a.push(key);r[k]=a;saveHk();keepY(()=>render(true));}
+function hkChk(key,v){const r=hkR();r.chk=r.chk||{};r.chk[key]=r.chk[key]===v?'':v;saveHk();keepY(()=>render(true));}
+function hkOpen(m){const st=hkSt(HK.recs[m]);go(hkV({m,s:st==='plan'?2:st==='done'||st==='fin'?3:1}));}
+function hkMiss(k){HKMSG=k;keepY(()=>render(true));const e=document.getElementById('hk_'+k);if(e)e.scrollIntoView({block:'center'});}
+function hkOk(step){const r=hkR();
+ if(step===1){if(!r.date)return hkMiss('date');if(!r.sou)return hkMiss('sou');r.pOk=true;if(!r.add)r.add=['shoka'];}
+ if(step===2){r.dDate=r.dDate||r.date||'';r.dTime=r.dTime||r.time||'';if(!r.dDate)return hkMiss('dDate');if(!r.did)r.did=hkAdd(r).slice();if(!r.kiroku)r.kiroku=getWho();r.dOk=true;}
+ if(step===3){r.fOk=true;}
+ saveHk();const m=view.m;go(hkV({done:m}));toast(step===1?`${hkMn(m)}の計画を決めました`:step===2?'当日の記録を残しました':'振り返りを残しました');}
+function hkDel(sure){if(!sure){HKDEL=true;keepY(()=>render(true));return;}HKDEL=false;const m=view.m;delete HK.recs[m];saveHk();go(hkV());toast(`${hkMn(m)}の記録を消しました`);}
+function hkSwStart(){HKSW={m:view.m,t:Date.now()};keepY(()=>render(true));hkTick();}
+function hkSwStop(){if(!HKSW)return;const s=Math.round((Date.now()-HKSW.t)/1000);HKSW=null;clearInterval(hkTick.t);const r=hkR();r.min=String(Math.floor(s/60));r.sec=String(s%60);saveHk();keepY(()=>render(true));}
+function hkTick(){clearInterval(hkTick.t);hkTick.t=setInterval(()=>{const e=document.getElementById('hkswv');if(!e||!HKSW){clearInterval(hkTick.t);return;}const s=Math.round((Date.now()-HKSW.t)/1000);e.textContent=`${Math.floor(s/60)}分${s%60}秒`;},500);}
+
+/* 見本の年間計画（書き下ろし・仮）。月・想定・設定・場面・知らせ方・あわせてすること・ねらい・時刻 */
+const HKDEMO=[[4,'火事','調理室から火が出た',0,0,['shoka'],'合図の音と、逃げるときの約束を知る','10:00'],[5,'地震','大きな揺れが1分つづいた',0,0,['shoka'],'揺れたときに、頭を守る姿勢をとる','10:00'],
+ [6,'大雨・川の水があふれる','「高齢者等避難」が出た',0,1,['shoka','renraku'],'避難先へ移る順番と、持って出る物を確かめる','10:30'],[7,'火事','事務室から火が出た',1,1,['shoka','tsuho'],'昼寝中の子を、起こして連れ出す手順を確かめる','13:30'],
+ [8,'地震','園庭で遊んでいるときに揺れた',6,1,['shoka'],'建物やへいから離れて集まる','10:00'],[9,'地震','大きな揺れのあと、電車が止まった',0,0,['shoka','hiki','renraku'],'保護者に引き渡すまでを、通して行う','10:30'],
+ [10,'火事','となりの建物から火が出た',0,1,['shoka','tsuho','shobo'],'通報・消火・避難を、消防署の人に見てもらう','10:00'],[11,'火事','調理室から火が出て、いつもの出口が使えない',4,1,['shoka','dai2'],'夕方の少ない人数で、第2の避難場所まで移る','17:30'],
+ [12,'地震','食事中に大きく揺れた',2,2,['shoka'],'知らされていなくても、合図で動けるかを確かめる','11:40'],[1,'火事','保育室の暖房のまわりから火が出た',3,2,['shoka','fuzai'],'指示を出す人がいないとき、代わりの人が指示を出す','08:15'],
+ [2,'地震','土曜日の保育中に揺れた',5,2,['shoka'],'少ない人数での役割の分け方を確かめる','10:00'],[3,'地震','散歩の帰り道で揺れた',7,2,['shoka'],'園の外で、近くの安全な場所に集まる','10:30']];
+const HKDEMOX={4:[250,'0歳・1歳のクラスは、おんぶひもを保育室の出入り口に置く'],5:[220,'棚の上の物を下ろす。次の回も、頭を守る姿勢を練習する'],6:[320,'持ち出し袋が重い。中身を2つに分ける'],7:[290,'昼寝中は、靴をまとめて持ち出す箱を用意する'],8:[210,'園庭の集まる場所に、目じるしを付ける'],9:[370,'引き渡しの記録の紙を、クラスごとに分けておく'],10:[200,'消火器の場所を、新しい職員に伝える'],11:[460,'夕方は職員が少ない。となりのクラスと合わせて動く順番を決める'],12:[240,'食事中は、いすを引いて机の下に入る練習をする'],1:[300,'代わりに指示を出す人を、朝の時間にも決めておく'],2:[280,'土曜日の係の分け方を、紙にして事務室にはる'],3:[330,'散歩の道ごとに、集まる場所を決めておく']};
+function hkDemo(){const fy=hkFy(),now=hkNowM(),K=nKids()||60,S=nStaff()||15;
+ HKDEMO.forEach(([mn,sou,set,ba,shi,add,nerai,time],i)=>{const m=`${mn>=4?fy:fy+1}-${String(mn).padStart(2,'0')}`;if(HK.recs[m])return;
+  const y=+m.slice(0,4);let d=10;const sat=ba===5;while(sat?new Date(y,mn-1,d).getDay()!==6:[0,6].includes(new Date(y,mn-1,d).getDay()))d++;
+  const r={demo:true,date:`${m}-${String(d).padStart(2,'0')}`,time,sou,set:set+'（見本）',ba:HKBA[ba],shi:HKSHI[shi],add:add.slice(),nerai:nerai+'（見本）',tanto:'主任（見本）',sho:add.includes('shobo')?'知らせた':'確かめていない',pOk:true};
+  if(m<now){const few=ba===4||ba===5;const X=HKDEMOX[mn];Object.assign(r,{dDate:r.date,dTime:time,ten:HKTEN[i%3],kids:String(few?Math.max(1,Math.round(K/4)):Math.max(1,K-2-i%3)),staff:String(few?Math.max(1,Math.round(S/4)):Math.max(1,S-1)),other:add.includes('hiki')?'12':add.includes('shobo')?'2':'0',
+    min:String(Math.floor(X[0]/60)),sec:String(X[0]%60),aizu:shi===2?['非常ベル']:['非常ベル','放送'],saki:add.includes('dai2')?'第2の避難場所（見本）':'園庭（見本）',kega:'なかった',did:add.slice(),kiroku:'主任（見本）',dOk:true,
+    chk:Object.fromEntries(HKCHK.map(([k],j)=>[k,(i+j)%5===0?'ka':k==='sukunai'&&!few?'na':'ok']).concat(add.map(a=>[a,'ok']))),
+    kodomo:'合図の音におどろいて泣く子がいたが、保育者のそばに集まれた（見本）',shokuin:'人数を伝える声が重なり、本部で聞き取りにくかった（見本）',next:X[1]+'（見本）',share:r.date,fOk:true});}
+  HK.recs[m]=r;});
+ saveHk();render(true);toast('見本の年間計画を入れました');}
+function hkDemoOff(){Object.keys(HK.recs).forEach(m=>{if(HK.recs[m].demo)delete HK.recs[m];});saveHk();render(true);toast('見本を消しました');}
+
+const hkChips=(k,cur,lab)=>`<div class="chips" role="group" aria-label="${lab}">${HKOPT[k].map((o,i)=>`<button type="button" class="chip${cur===o?' on':''}" aria-pressed="${cur===o}" onclick="hkPick('${k}',${i})">${esc(o)}</button>`).join('')}</div>`;
+const hkMsg=(k,t)=>HKMSG===k?`<p class="missmsg">▲ ${t}</p>`:'';
+const hkSteps=(m,s,r)=>`<div class="hksteps" role="group" aria-label="すすめる順">${[[1,'計画',r&&r.pOk],[2,'当日の記録',r&&r.dOk],[3,'振り返り',r&&r.fOk]].map(([n,t,ok])=>`<button type="button" class="${s===n?'on':''}"${s===n?' aria-current="step"':''} onclick="HKDEL=false;go(hkV({m:'${m}',s:${n}}))"><span class="hkn">${ok?'✔':n}</span><span>${t}${ok?'<span class="vh">（すんでいます）</span>':''}</span></button>`).join('')}</div>`;
+
+/* 計画書で決めていること（その月の想定に関係するもの）。決めていない所は、カードへ */
+function hkKime(r){const s=r.sou||'',add=hkAdd(r),R=[];const dai=[A.h_dai1,A.h_dai2].filter(Boolean).join('、');
+ R.push(['指示を出す人',A.h_chief?A.h_chief+(dai?`（いないときは ${dai}）`:''):'','c_honbu']);
+ R.push(['人数の確かめ方',A.j_tenko||'','c_yure']);R.push(['持ち出し袋を置く場所',A.s_mochi_basho||'','c_mochidashi']);
+ if(s==='火事')R.push(['火事のときの逃げ道',vv('j_fire',''),'c_tsunami']);
+ if(/地震/.test(s)){R.push(['保育室で揺れたとき',jl(A.j_shitsu),'c_yure']);R.push(['揺れがおさまったら集まる所',vv('j_after',''),'c_yure']);}
+ if(s==='地震と津波'){R.push(['津波のおそれがあるとき、逃げる先',vv('j_tsu',''),'c_tsunami']);if(A.j_tsu&&!/心配はない|まだ決めていない/.test(A.j_tsu))R.push(['逃げる先までの時間',vv('j_tsu_min',''),'c_tsunami']);}
+ if(/大雨|土砂/.test(s)){R.push(['大雨のときの避難先',okv(A.hz_shelter),'c_hazard']);R.push(['「高齢者等避難」が出たら',A.r_d_kou||'','c_hoikuchu']);R.push(['「避難指示」が出たら',vv('r_d_shiji',''),'c_hoikuchu']);}
+ if(add.includes('hiki'))R.push(['保護者以外の人に渡すとき',A.j_dairi||'','c_hikiwatashi']);
+ const seen=new Set();
+ return `<div class="box hkbox"><h2 class="h2s">計画書で決めていること</h2><p class="muted sm" style="margin:0 0 10px">${s?'この想定に関係するものを出しています。':'想定を選ぶと、関係するものが増えます。'}訓練では、このとおりに動けるかを確かめます。</p>
+ <dl class="hkk">${R.map(([t,v,c])=>{const need=!v&&CARDS.some(x=>x.id===c)&&!seen.has(c);if(need)seen.add(c);return `<dt>${t}</dt><dd>${v?esc(v):`<span class="flag">まだ決めていません</span>${need?` <button type="button" class="btn sm ghost" onclick="startCard('${c}')">カードで決める</button>`:''}`}</dd>`;}).join('')}</dl></div>`;}
+
+function hkPlan(m,r){const pm=hkPrev(m),pr=HK.recs[pm];const add=hkAdd(r);
+ return `${r.pOk?'':hkYlink(m)}${pr&&pr.next?`<div class="box hkbox hkprev"><h2 class="h2s">前の回（${hkMn(pm)}）の振り返りで、次に直すと決めたこと</h2><p style="margin:0;white-space:pre-wrap">${esc(pr.next)}</p></div>`:''}
+ <div class="box hkform">
+  <div class="field" id="hk_date"><label for="hkdate">おこなう日</label><input id="hkdate" type="date" min="${m}-01" max="${m}-31" value="${esc(r.date||'')}" oninput="hkSet('date',this.value)">${hkMsg('date','おこなう日を入れてください。')}</div>
+  <div class="field"><label for="hktime">始める時刻</label><input id="hktime" type="time" value="${esc(r.time||'')}" oninput="hkSet('time',this.value)"></div>
+  <div class="field" id="hk_sou"><span class="flab">何が起きたことにしますか（想定）</span>${hkChips('sou',r.sou,'想定をえらぶ')}${hkMsg('sou','想定を1つ選んでください。')}</div>
+  <div class="field"><label for="hkset">火元や、くわしい設定</label><input id="hkset" class="wide" value="${esc(r.set||'')}" placeholder="${esc(HKSETPH[r.sou]||'例：調理室から火が出た')}" oninput="hkSet('set',this.value)"></div>
+  <div class="field"><span class="flab">どの場面で起きたことにしますか</span>${hkChips('ba',r.ba,'場面をえらぶ')}</div>
+  <div class="field"><span class="flab">前もって知らせますか</span>${hkChips('shi',r.shi,'知らせ方をえらぶ')}</div>
+  <div class="field"><span class="flab">あわせてすること（いくつでも）</span><div class="chips" role="group" aria-label="あわせてすることをえらぶ">${HKADD.map(([k,t])=>`<button type="button" class="chip${add.includes(k)?' on':''}" aria-pressed="${add.includes(k)}" onclick="hkTog('add','${k}')">${t}</button>`).join('')}</div></div>
+  <div class="field"><label for="hknerai">ねらい（この回で確かめたいこと）</label><textarea id="hknerai" class="txt" rows="2" placeholder="例：昼寝中の子を、起こして連れ出す手順を確かめる" oninput="hkSet('nerai',this.value)">${esc(r.nerai||'')}</textarea></div>
+  <div class="field"><label for="hktanto">この回の担当</label><input id="hktanto" value="${esc(r.tanto||'')}" placeholder="例：主任" oninput="hkSet('tanto',this.value)"></div>
+  <div class="field"><span class="flab">消防署への知らせ</span>${hkChips('sho',r.sho,'消防署への知らせ')}<p class="muted sm" style="margin:6px 0 0">消防法の訓練として行うときは、前もって消防署に知らせる決まりがあります。</p></div>
+  <div class="row" style="margin-top:6px"><button type="button" class="btn pri" onclick="hkOk(1)">${r.pOk?'この内容にする':'この計画で決める'}</button></div>
+  ${HK.recs[m]?`<div class="row pin2">${HKDEL?`<span class="flag">${hkMn(m)}の計画と記録を、全部消しますか</span><button type="button" class="btn sm" onclick="hkDel(true)">消す</button><button type="button" class="btn sm ghost" onclick="HKDEL=false;keepY(()=>render(true))">消さない</button>`:`<button type="button" class="btn sm ghost" onclick="hkDel()">この月の計画と記録を消す</button>`}</div>`:''}
+ </div>${hkKime(r)}`;}
+
+function hkDo(m,r){const did=r.did||hkAdd(r),add=hkAdd(r);const run=HKSW&&HKSW.m===m;
+ return `<div class="box hkbox hksum">${r.pOk?`<p style="margin:0"><b>計画</b>　${esc([hkDay(r.date)+(r.time?' '+r.time:''),hkLine(r)].filter(Boolean).join('　'))}</p>${r.nerai?`<p class="muted" style="margin:4px 0 0">ねらい：${esc(r.nerai)}</p>`:''}`:`<p style="margin:0 0 8px">この月の計画が、まだ決まっていません。計画がなくても、当日の記録は残せます。</p><button type="button" class="btn sm ghost" onclick="go(hkV({m:'${m}',s:1}))">計画を立てる</button>`}</div>
+ <div class="box hkform">
+  <div class="field" id="hk_dDate"><label for="hkddate">おこなった日</label><input id="hkddate" type="date" value="${esc(r.dDate||r.date||'')}" oninput="hkSet('dDate',this.value)">${hkMsg('dDate','おこなった日を入れてください。')}</div>
+  <div class="field"><label for="hkdtime">始めた時刻</label><input id="hkdtime" type="time" value="${esc(r.dTime||r.time||'')}" oninput="hkSet('dTime',this.value)"></div>
+  <div class="field"><span class="flab">天気</span>${hkChips('ten',r.ten,'天気をえらぶ')}</div>
+  <div class="field"><span class="flab">参加した人数</span><div class="hknums"><label>子ども<input class="hknum" inputmode="numeric" value="${esc(r.kids||'')}" oninput="hkSet('kids',this.value)">人</label><label>職員<input class="hknum" inputmode="numeric" value="${esc(r.staff||'')}" oninput="hkSet('staff',this.value)">人</label><label>そのほか<input class="hknum" inputmode="numeric" value="${esc(r.other||'')}" oninput="hkSet('other',this.value)">人</label></div><p class="muted sm" style="margin:6px 0 0">「そのほか」は、保護者・地域の人・消防署の人などです。</p></div>
+  <div class="field"><span class="flab">かかった時間（合図から、人数を確かめ終わるまで）</span>
+   ${run?`<div class="hksw"><span id="hkswv" class="hkswv" aria-live="off">はかっています</span><button type="button" class="btn" onclick="hkSwStop()">止めて、時間を入れる</button></div>`
+   :`<div class="hknums"><label><input class="hknum" inputmode="numeric" value="${esc(r.min||'')}" oninput="hkSet('min',this.value)" aria-label="分">分</label><label><input class="hknum" inputmode="numeric" value="${esc(r.sec||'')}" oninput="hkSet('sec',this.value)" aria-label="秒">秒</label><button type="button" class="btn sm ghost" onclick="hkSwStart()">ここで、はかる</button></div>`}</div>
+  <div class="field"><span class="flab">合図・知らせ方（いくつでも）</span><div class="chips" role="group" aria-label="合図をえらぶ">${HKAIZU.map(t=>`<button type="button" class="chip${(r.aizu||[]).includes(t)?' on':''}" aria-pressed="${(r.aizu||[]).includes(t)}" onclick="hkTog('aizu','${t}')">${t}</button>`).join('')}</div></div>
+  <div class="field"><label for="hksaki">行った避難場所</label><input id="hksaki" class="wide" value="${esc(r.saki||'')}" placeholder="例：園庭" oninput="hkSet('saki',this.value)"></div>
+  <div class="field"><span class="flab">あわせてしたこと</span><div class="chips" role="group" aria-label="あわせてしたことをえらぶ">${HKADD.filter(([k])=>add.includes(k)||did.includes(k)).map(([k,t])=>`<button type="button" class="chip${did.includes(k)?' on':''}" aria-pressed="${did.includes(k)}" onclick="hkTog('did','${k}')">${t}</button>`).join('')||'<span class="muted">計画で選んだものが、ここに出ます。</span>'}</div></div>
+  <div class="field"><span class="flab">けがをした子・体調をくずした子</span>${hkChips('kega',r.kega,'けがや体調')}${r.kega==='あった'?`<textarea class="txt" rows="2" style="margin-top:8px" aria-label="けがや体調のようす" placeholder="例：2歳の子が、階段でつまずいてひざをすりむいた。手当てをした" oninput="hkSet('kegaMemo',this.value)">${esc(r.kegaMemo||'')}</textarea>`:''}</div>
+  <div class="field"><label for="hkkiroku">記録した人</label><input id="hkkiroku" value="${esc(r.kiroku||getWho()||'')}" placeholder="例：主任" oninput="hkSet('kiroku',this.value)"></div>
+  <div class="row" style="margin-top:6px"><button type="button" class="btn pri" onclick="hkOk(2)">${r.dOk?'この内容にする':'記録を残す'}</button></div>
+ </div>`;}
+
+function hkFuri(m,r){const add=(r.did||hkAdd(r));const C=r.chk||{};const Q=HKCHK.concat(HKADD.filter(([k])=>add.includes(k)&&HKCHKADD[k]).map(([k])=>[k,HKCHKADD[k]]));const ka=Q.filter(([k])=>C[k]==='ka').length;
+ return `<div class="box hkbox hksum">${r.dOk?`<p style="margin:0"><b>当日</b>　${esc([hkDay(r.dDate)+(r.dTime?' '+r.dTime:''),hkLine(r),hkTime(r)?'かかった時間 '+hkTime(r):''].filter(Boolean).join('　'))}</p>`:`<p style="margin:0 0 8px">当日の記録が、まだありません。先に当日の記録を書くと、振り返りやすくなります。</p><button type="button" class="btn sm ghost" onclick="go(hkV({m:'${m}',s:2}))">当日の記録を書く</button>`}</div>
+ <div class="box hkform">
+  <p class="flab" style="margin:0 0 2px">項目ごとに振り返る</p><p class="muted sm" style="margin:0 0 6px">職員みんなで話しながら、近いものを選びます。${ka?`「課題あり」は ${ka} つです。`:''}</p>
+  ${Q.map(([k,t])=>`<div class="hkq"><p>${t}</p><div class="chips" role="group" aria-label="${t}">${HK3.map(([v,l])=>`<button type="button" class="chip${C[k]===v?' on':''}${v==='ka'?' ka':''}" aria-pressed="${C[k]===v}" onclick="hkChk('${k}','${v}')">${l}</button>`).join('')}</div></div>`).join('')}
+  <div class="field" style="margin-top:14px"><label for="hkkodomo">子どもの様子</label><textarea id="hkkodomo" class="txt" rows="3" placeholder="例：合図の音におどろいて泣く子がいたが、保育者のそばに集まれた" oninput="hkSet('kodomo',this.value)">${esc(r.kodomo||'')}</textarea></div>
+  <div class="field"><label for="hkshokuin">職員の動き・気づいたこと</label><textarea id="hkshokuin" class="txt" rows="3" placeholder="例：人数を伝える声が重なり、本部で聞き取りにくかった" oninput="hkSet('shokuin',this.value)">${esc(r.shokuin||'')}</textarea></div>
+  <div class="field"><label for="hknext">次に直すこと</label><textarea id="hknext" class="txt" rows="3" placeholder="例：0歳・1歳のクラスは、おんぶひもを保育室の出入り口に置く" oninput="hkSet('next',this.value)">${esc(r.next||'')}</textarea><p class="muted sm" style="margin:6px 0 0">ここに書いたことは、次の月の計画のいちばん上に出ます。計画書を直すときは、「計画書」から開きます。</p></div>
+  <div class="field"><label for="hkshare">職員みんなに伝えた日</label><input id="hkshare" type="date" value="${esc(r.share||'')}" oninput="hkSet('share',this.value)"></div>
+  <div class="row" style="margin-top:6px"><button type="button" class="btn pri" onclick="hkOk(3)">${r.fOk?'この内容にする':'振り返りを残す'}</button></div>
+ </div>`;}
+
+/* 1年を通して：まだ入っていないもの／かかった時間 */
+function hkNuke(M){const P=M.map(m=>HK.recs[m]).filter(r=>r&&(r.pOk||r.dOk));if(!P.length)return '';const has=f=>P.some(f),N=[];
+ if(!has(r=>r.sou==='火事'))N.push('火事の想定');if(!has(r=>/地震/.test(r.sou||'')))N.push('地震の想定');
+ [['昼寝中','昼寝中'],['朝の受け入れの時間','朝の受け入れの時間'],['夕方・延長保育の時間','夕方・延長保育の時間'],['土曜日（人が少ない日）','土曜日'],['散歩・園の外','散歩・園の外']].forEach(([v,t])=>{if(!has(r=>r.ba===v))N.push(t);});
+ if(!has(r=>r.shi===HKSHI[2]))N.push('だれにも知らせずに行う回');
+ [['fuzai','指示を出す人がいない想定'],['hiki','保護者への引き渡し'],['renraku','保護者への連絡を実際に送る'],['shobo','消防署に来てもらう回'],['dai2','第2の避難場所まで移る'],['tsuho','119番の通報の練習'],['fushin','不審な人が来たときの動き'],['kyukyu','救急の手当て']].forEach(([k,t])=>{if(!has(r=>hkAdd(r).includes(k)))N.push(t);});
+ const nos=M.filter(m=>{const r=HK.recs[m];return r&&(r.pOk||r.dOk)&&!hkAdd(r).includes('shoka');}).map(hkMn);
+ if(!N.length&&!nos.length)return '';
+ return `<div class="box hkbox"><h2 class="h2s">この年度の計画に、まだ入っていないもの</h2>${N.length?`<ul class="hktags">${N.map(t=>`<li>${t}</li>`).join('')}</ul><p class="muted sm" style="margin:0">国の保育所保育指針の解説は、いろいろな時間・活動・場所で起きることを想定して訓練するよう求めています。全部を入れる決まりではありません。園に合うものを選んでください。</p>`:''}${nos.length?`<p class="flag" style="margin:${N.length?'10px':'0'} 0 0">消火の訓練が入っていない月：${nos.join('・')}</p>`:''}</div>`;}
+function hkChart(M){const D=M.map(m=>[m,HK.recs[m]]).filter(([m,r])=>r&&r.dOk&&hkSec(r)>0);if(D.length<2)return '';const mx=Math.max(...D.map(([m,r])=>hkSec(r)));
+ return `<div class="box hkbox"><h2 class="h2s">避難にかかった時間</h2><p class="muted sm" style="margin:0">合図から、人数を確かめ終わるまでの時間です。</p><ul class="hkbars">${D.map(([m,r])=>`<li><span class="hkbm">${hkMn(m)}</span><span class="hkbt"><i style="width:${Math.max(4,Math.round(hkSec(r)/mx*100))}%"></i></span><span class="hkbv">${hkTime(r)}</span><span class="hkbs muted sm">${esc([r.sou,r.ba].filter(Boolean).join('・'))}</span></li>`).join('')}</ul><p class="muted sm" style="margin:0">想定や場面がちがうと、かかる時間も変わります。同じ場面の前の回とくらべて見てください。</p></div>`;}
+function hkRule(){const t=A.en_type||'';const a=(u,x)=>`<a href="${u}" target="_blank" rel="noopener">${x}</a>`;
+ const L=/認可保育所|小規模保育/.test(t)?'避難と消火の訓練は、少なくとも毎月1回おこなう決まりです。'
+  :t==='幼稚園'?'国の決まりでは、消火と避難の訓練を年に2回以上おこないます。回数を上乗せする決まりがあるかは、自治体に確かめてください。'
+  :t==='認定こども園'?'認定こども園は、園の型によって回数の決まりがちがいます。保育所と同じ「毎月1回以上」になるかは、自治体に確かめてください。'
+  :'保育所・小規模保育は、避難と消火の訓練を少なくとも毎月1回おこなう決まりです。幼稚園は、消火と避難の訓練を年に2回以上おこないます。園の種類ごとの決まりは、自治体に確かめてください。';
+ return `<div class="box hkbox"><h2 class="h2s">回数などの決まり</h2><ul class="hkrule"><li>${L}</li><li>消防法の訓練として行うときは、前もって消防署に知らせます。</li><li>浸水や土砂災害のおそれがある区域にあり、市区町村の防災計画に名前がのっている園は、訓練の結果を市区町村に報告します。</li></ul>
+ <p class="muted sm" style="margin:8px 0 0">出典：${a('https://laws.e-gov.go.jp/law/323M40000100063','児童福祉施設の設備及び運営に関する基準 第6条')}／${a('https://laws.e-gov.go.jp/law/426M60000100061','家庭的保育事業等の設備及び運営に関する基準 第7条')}／${a('https://laws.e-gov.go.jp/law/336M50000008006','消防法施行規則 第3条')}／${a('https://laws.e-gov.go.jp/law/324AC0000000193','水防法 第15条の3')}（2026年12月に確認）。決まりの読み方は監修前です。</p></div>`;}
+
+function hkTbl(M){const n=v=>v===''||v==null?'—':esc(v);
+ return `<div class="qhead"><button type="button" class="btn ghost sm" onclick="go(hkV())">← 訓練の一覧へ</button></div><h1>${hkFy()}年度の避難訓練の記録</h1><p class="muted">1年分を、1つの表にまとめています。監査などで聞かれたときに、そのまま見せられます。</p>
+ <div class="hktw" tabindex="0" role="region" aria-label="1年分の記録の表"><table class="hktbl"><thead><tr><th>月</th><th>おこなった日</th><th>想定</th><th>場面</th><th>前もって知らせたか</th><th>あわせてしたこと</th><th>子ども</th><th>職員</th><th>かかった時間</th><th>課題ありの数</th><th>次に直すこと</th></tr></thead><tbody>
+ ${M.map(m=>{const r=HK.recs[m];if(!r||!(r.pOk||r.dOk))return `<tr><th>${hkMn(m)}</th><td colspan="10" class="muted">計画・記録は、まだありません</td></tr>`;const ka=Object.values(r.chk||{}).filter(v=>v==='ka').length;
+  return `<tr><th>${hkMn(m)}</th><td>${r.dOk?esc(hkDay(r.dDate))+(r.dTime?'<br>'+esc(r.dTime):''):`<span class="muted">（予定）${esc(hkDay(r.date))}</span>`}</td><td>${n(r.sou)}${r.set?`<br><span class="muted">${esc(r.set)}</span>`:''}</td><td>${n(r.ba)}</td><td>${n(r.shi)}</td><td>${(r.dOk?(r.did||[]):hkAdd(r)).map(k=>esc(HKADDN[k]||k)).join('<br>')||'—'}</td><td>${r.dOk?n(r.kids):'—'}</td><td>${r.dOk?n(r.staff):'—'}</td><td>${r.dOk&&hkTime(r)?hkTime(r):'—'}</td><td>${r.fOk?ka:'—'}</td><td>${r.next?esc(r.next):'—'}</td></tr>`;}).join('')}
+ </tbody></table></div><p class="muted sm" style="margin-top:12px">本番では、印刷・PDF にできます。監査で見る期間や書類は、市や県ごとに違います（園の市の資料で確かめてください）。</p>`;}
+
+function hkpage(){const fy=hkFy(),M=hkMonths(fy),now=hkNowM();
+ if(view.v==='tbl')return `<div class="hk">${hkTbl(M)}</div>`;
+ if(view.v==='yomi'&&view.m)return `<div class="hk">${hkYomi(view.m)}</div>`;
+ if(view.m){const m=view.m,r=HK.recs[m]||{},s=view.s||1;const body=s===2?hkDo(m,r):s===3?hkFuri(m,r):hkPlan(m,r);HKMSG='';
+  return `<div class="hk"><div class="qhead"><button type="button" class="btn ghost sm" onclick="HKDEL=false;go(hkV())">← 訓練の一覧へ</button></div><h1>${+m.slice(0,4)}年${hkMn(m)}の避難訓練</h1>${hkSteps(m,s,HK.recs[m])}${body}</div>`;}
+ const any=M.some(m=>HK.recs[m]),demo=M.some(m=>HK.recs[m]&&HK.recs[m].demo),inFy=M.includes(now);
+ let nowBox='';
+ if(inFy){const r=HK.recs[now],st=hkSt(r),i=M.indexOf(now),nx=M[i+1],nst=nx?hkSt(HK.recs[nx]):'';
+  const act=st==='none'||st==='part'?[`${hkMn(now)}の計画を${st==='part'?'つづける':'立てる'}`,`go(hkV({m:'${now}',s:1}))`]:st==='plan'?['当日の記録を書く',`go(hkV({m:'${now}',s:2}))`]:st==='done'?['振り返りを書く',`go(hkV({m:'${now}',s:3}))`]:nx&&(nst==='none'||nst==='part')?[`${hkMn(nx)}の計画を立てる`,`go(hkV({m:'${nx}',s:1}))`]:null;
+  nowBox=`<div class="box hknow"><h2 class="h2s">今月（${hkMn(now)}）の訓練</h2><p style="margin:0 0 4px">${r&&(r.date||r.sou)?esc([hkDay(r.date)+(r.time?' '+r.time:''),hkLine(r)].filter(Boolean).join('　')):'まだ計画がありません。'}</p>${st==='none'?'<div style="height:6px"></div>':''}${st==='none'?'':`<p class="muted sm" style="margin:0 0 10px">いまの状態：${HKSTW[st]}${st==='fin'?'（今月の分は、すんでいます）':''}</p>`}${act?`<button type="button" class="btn pri" onclick="${act[1]}">${act[0]}</button>`:''}</div>`;}
+ const late=any?M.filter(m=>m<now&&!(HK.recs[m]&&HK.recs[m].dOk)).map(hkMn):[];
+ const cnt=M.filter(m=>HK.recs[m]&&HK.recs[m].pOk).length,dn=M.filter(m=>HK.recs[m]&&HK.recs[m].dOk).length;
+ return `<div class="hk"><h1>訓練</h1><p class="muted">毎月の避難訓練を、計画する・当日の記録を残す・振り返る、の順で進めます。振り返りで書いた「次に直すこと」は、次の月の計画に出ます。カードを使って話し合うのは「研修」です。</p>
+ ${nowBox}${inFy?hkYbox(M,now):''}
+ <div class="hkhead"><h2 class="h2s" style="margin:0">${fy}年度の計画と記録</h2><span class="muted sm">計画 ${cnt} か月・おこなった ${dn} 回</span></div>
+ ${late.length?`<p class="flag" style="margin:0 0 8px">当日の記録がまだない月：${late.join('・')}</p>`:''}
+ <div class="hklist">${M.map(m=>{const r=HK.recs[m],st=hkSt(r);return `<button type="button" class="hkrow ${st}${m===now?' cur':''}${view.done===m?' fresh':''}" onclick="hkOpen('${m}')"><span class="hkm">${hkMn(m)}${m===now?'<span class="hkcur">今月</span>':''}</span><span class="hkx">${r&&r.sou?`<span>${esc(r.sou+(r.ba?'・'+r.ba:''))}</span>`:'<span class="muted">まだ決めていません</span>'}${r&&(r.date||r.shi)?`<span class="muted sm">${esc([hkDay(r.dOk?r.dDate:r.date),r.shi].filter(Boolean).join('　'))}</span>`:''}</span>${st==='none'?'':`<span class="hkst ${st}">${HKSTW[st]}</span>`}<span class="hkgo" aria-hidden="true">›</span></button>`;}).join('')}</div>
+ <div class="row" style="margin:0 0 18px"><button type="button" class="btn sm ghost" onclick="go({p:'hk',y:${fy-1}})">← ${fy-1}年度</button>${fy<hkFyNow()+1?`<button type="button" class="btn sm ghost" onclick="go({p:'hk',y:${fy+1}})">${fy+1}年度 →</button>`:''}${any?`<button type="button" class="btn sm" onclick="go(hkV({v:'tbl'}))">1年分を表で見る</button>`:''}</div>
+ ${any?'':`<div class="box hkbox"><p style="margin:0 0 8px">この年度の計画は、まだありません。</p><p class="muted" style="margin:0 0 10px">月を押して、1か月ずつ計画を立てます。見本の年間計画を入れて、動きを見ることもできます。</p><button type="button" class="btn sm ghost" onclick="hkDemo()">見本の年間計画を入れてみる</button></div>`}
+ ${hkNuke(M)}${hkChart(M)}${hkRule()}
+ ${demo?`<div class="row" style="margin:0 0 10px"><button type="button" class="btn sm ghost" onclick="hkDemoOff()">見本の計画と記録を消す</button></div>`:''}
+ <p class="muted sm" style="margin-top:12px">見本の計画と、振り返りの項目は、仮のものです（監修前）。試作では、このブラウザにだけ残ります。本番では、園の職員みんなで見られます。</p></div>`;}
+
+/* 監査の準備：避難訓練の行（今年度と前の年度の、当日の記録の数） */
+function hkAudit(row){const fy=hkFyNow(),now=hkNowM();const cnt=y=>hkMonths(y).filter(m=>HK.recs[m]&&HK.recs[m].dOk).length;const a=cnt(fy),b=cnt(fy-1);
+ const past=hkMonths(fy).filter(m=>m<now),miss=past.filter(m=>!(HK.recs[m]&&HK.recs[m].dOk)).map(hkMn);const mai=!/幼稚園|認定こども園/.test(A.en_type||'');/* 毎月の決まりがある園（園の種類が未記入のときも、月ごとに見る） */
+ const ok=a+b===0?false:mai?!miss.length:true;
+ return row(ok,'避難訓練をしている',a+b?`避難訓練の記録：${fy}年度 ${a} 回・${fy-1}年度 ${b} 回${mai&&miss.length?`。${fy}年度で記録のない月：${miss.join('・')}`:''}`:'避難訓練の記録がまだありません',`<button class="lnk" onclick="go({p:'hk'})">訓練へ</button>`);}
+
+/* ===== 訓練の読み物：その月におすすめの訓練（季節・近ごろの災害・ほかの園や自治体の例）2026-12-02 =====
+   依頼：その時期に合わせたおすすめの訓練を、事例を交えた読み物に。最近起きた災害をもとに考える。
+   文は書き下ろし（仮・監修前）。ほかの園や自治体の例は、公開されている資料を自分で開いて確かめ、自分の言葉で書いた（様式や文は写していない）。
+   出来事と資料は 2026年12月に確かめた。数字は出典にあるものだけ。
+   an＝おすすめの訓練（想定・設定・場面・知らせ方・あわせてすること・ねらい・時刻）。ba は HKBA、shi は HKSHI の番号。 */
+const HKYS={
+ D1:['高知県教育委員会「保育所・幼稚園等 防災マニュアル作成の手引き〜地震・津波編〜」','https://www.pref.kochi.lg.jp/doc/bousaimanyuaru/file_contents/2012042500217_www_pref_kochi_lg_jp_uploaded_attachment_71387.pdf'],
+ D2:['高知県教育委員会「保育所・幼稚園等 南海トラフ地震対策事例集」','https://www.pref.kochi.lg.jp/doc/jireisyuu-2/file_contents/2014041600073_www_pref_kochi_lg_jp_uploaded_attachment_116240.pdf'],
+ E:['足利市「避難訓練実施年間計画」','https://www.city.ashikaga.tochigi.jp/manage/contents/upload/633fcf8739e08.pdf'],
+ G:['石川県「児童福祉施設における防災計画作成指針（案）」','https://www.pref.ishikawa.lg.jp/kosodate/bousai/documents/sisinan2.pdf'],
+ H:['東京都教育委員会「避難訓練計画と実践事例（幼稚園）」','https://www.kyoiku.metro.tokyo.lg.jp/school/content/files/disaster_drill/28.pdf'],
+ N:['佐倉市「佐倉保育園安全計画」','https://www.city.sakura.lg.jp/material/files/group/24/R8anzenkeikaku.pdf'],
+ O:['大阪市の資料（乳幼児の避難訓練の例）','https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000462/462909/houkoku2-11.pdf']
+};
+const HKY={
+ 4:{t:'はじめての合図を、こわくないものにする',lead:'新しい子と新しい職員が入る月です。合図の音と、逃げるときの約束を知るところから始めます。',
+  ki:['4月は、合図の音を初めて聞く子がいます。大きな音におどろいて、動けなくなる子もいます。この月は、速さよりも「音が鳴ったら、先生のそばに集まる」ことを知るのがねらいです。',
+   '職員も入れかわります。だれが指示を出すか、だれが通報・消火・誘導をするかを、この月に決め直して、訓練で一度動いてみます。'],
+  sai:[{d:"2026年4月20日（月）16時52分ごろ",t:"三陸沖の地震と津波警報",b:"青森県の階上町で震度5強を観測し、17時8分に、北海道・青森県・岩手県の太平洋側に津波警報が出ました。19時30分には、「北海道・三陸沖後発地震注意情報」が出ました。お迎えの時間と重なる時刻です。",q:"お迎えの時間に津波警報が出たら、迎えに来た保護者に子どもを渡しますか。それとも、一緒に高い所へ逃げますか。4月は、新しい職員が逃げる先をまだ歩いていない月です。早めに一度、一緒に歩いておきます。",src:[["https://www.jma.go.jp/jma/press/2604/20a/202604201800.html", "気象庁の報道発表（2026年4月20日）"], ["https://www.jma.go.jp/jma/press/2604/20b/nceq202604201920.html", "後発地震注意情報について"]]}],
+  rei:[['高知県の手引きでは','4月の例は、年度の始めなので、合図で逃げることを前もって知らせておきます。ベルの音で泣き出す子には、声をかけて安心させるよう書いています。','D1'],
+   ['足利市の年間計画では','4月は災害の想定を置かず、訓練の目的と方法、合図のベルを知らせる回にしています。職員の役割の分け方も、この月に確かめます。','E'],
+   ['石川県の指針案では','災害にあったことのある子は、ベルの音で当時を思い出すことがあります。前もって「鳴らすよ」と伝える、鳴らさずに行う、という工夫をあげています。','G']],
+  an:[{n:'合図を知る回',sou:'火事',set:'調理室から火が出た',ba:0,shi:0,add:['shoka'],nerai:'合図の音と、逃げるときの約束を知る。職員は、自分の役割を確かめる',time:'10:00'}]},
+ 5:{t:'揺れたら、まず頭を守る',lead:'園の生活に慣れてきた月です。地震のときの「身を守る姿勢」を、部屋でも園庭でもできるようにします。',
+  ki:['5月は、園庭や散歩に出る時間が増えます。部屋の中だけでなく、外で揺れたときにどこへ寄るかも、子どもと一緒に確かめておく時期です。',
+   '5月は、国の「水防月間」です（北海道は6月）。梅雨に入る前に、園のまわりの川や低い土地を、ハザードマップでもう一度見ておくと、6月の訓練を考えやすくなります。'],
+  sai:[],
+  rei:[['東京都の幼稚園の計画例では','4月と5月は、どちらも前もって知らせたうえでの地震の訓練です。物が「落ちてこない・倒れてこない・移動してこない」場所を自分で探して、ダンゴムシのポーズをとります。5月は、4月にできたことを認めて、自信を持てるようにします。','H'],
+   ['足利市の年間計画では','5月の火事の訓練は前もって知らせ、子どもにこわい思いをさせないようにしています。散歩や園の外の保育のときにも訓練をする、と書きそえています。','E']],
+  an:[{n:'身を守る姿勢の回',sou:'地震',set:'大きな揺れが1分つづいた',ba:0,shi:0,add:['shoka'],nerai:'揺れたときに、物が落ちてこない場所で頭を守る',time:'10:00'},
+   {n:'園庭で揺れた回',sou:'地震',set:'園庭で遊んでいるときに揺れた',ba:6,shi:1,add:['shoka'],nerai:'建物やへいから離れて、園庭のまん中に集まる',time:'10:30'}]},
+ 6:{t:'大雨のとき、いつ・どこへ動くかを決めておく',lead:'大雨の多い時期が始まります。雨の訓練は、火事とちがい、「動き出す時」を自分たちで決める訓練です。',
+  ki:['大雨は、地震や火事とちがって、起きる前に情報が出ます。「高齢者等避難」が出たらどうするか、保護者にいつ迎えを頼むかを、計画書のとおりに声に出して動いてみます。',
+   '6月は、国の「土砂災害防止月間」です。がけや川の近くの園は、避難先まで実際に歩いて、小さい子を連れて行けるかを確かめます。',
+   '雨の日は、園庭に集まれません。雨の日にどこへ集まるかも、この月に決めておきます。'],
+  sai:[{d:"2026年6月8日（月）8時38分ごろ",t:"フィリピン付近の地震と津波注意報",b:"遠い海の大きな地震で、9時5分に、茨城県から沖縄県までの太平洋側に津波注意報が出ました。日本では揺れを感じなくても、津波は来ます。朝の受け入れの時間でした。",q:"朝の受け入れの時間に注意報が出たら、海や川の近くの散歩・園の外の活動をやめる、と決めるのはだれですか。登園してくる保護者に、どこで、どう伝えますか。",src:[["https://www.jma.go.jp/jma/press/2606/08a/202606081030.html", "気象庁の報道発表（2026年6月8日）"]]}],
+  rei:[['佐倉保育園の安全計画では','風水害の回で、台風や集中豪雨、雷のときに園舎の中でどう身を守るかに加えて、断水や停電のときの動きも確かめています。','N'],
+   ['高知県の手引きでは','水害の回で、決めてある避難場所や高台へ移るときの、職員の役割を確かめておくよう書いています。','D1'],
+   ['大阪市の資料では','0〜2歳の訓練の例に、雨の日を想定した訓練と、おんぶひもで移る経験を入れています。','O']],
+  an:[{n:'大雨で早めに動く回',sou:'大雨・川の水があふれる',set:'「高齢者等避難」が出た',ba:0,shi:1,add:['shoka','renraku'],nerai:'動き出す時と、避難先へ移る順番、持って出る物を確かめる',time:'10:30'},
+   {n:'がけの近くの園の回',sou:'土砂くずれ',set:'土砂災害警戒情報が出た',ba:0,shi:1,add:['shoka','dai2'],nerai:'がけから離れた部屋や、避難先へ移る',time:'10:30'}]},
+ 7:{t:'プールや水遊びの最中に起きたら',lead:'水着で、はだしで、体がぬれている。ふだんの訓練と、いちばん条件がちがう場面です。',
+  ki:['水遊びの時期は、子どもがはだしで、服を着ていません。揺れたらまず水から出す、はき物をはかせる、体をふいて冷やさない、という順番を、職員で決めておきます。',
+   '暑い日は、園庭に長く集まっていられません。日かげや、すずしい部屋へ移るまでを、訓練に入れます。水と帽子も、持って出る物に入れておきます。2026年は、5月から9月に熱中症で救急搬送された77,638人のうち、41,174人が7月でした（<a href="https://www.fdma.go.jp/pressrelease/houdou/items/kyuuki_20261028_2.pdf" target="_blank" rel="noopener">消防庁のまとめ</a>）。'],
+  sai:[{d:"2025年7月30日（水）8時25分ごろ",t:"カムチャツカ半島付近の地震と津波警報",b:"日本での揺れは震度2まででしたが、9時40分に、太平洋側の広い範囲に津波警報が出ました。全国で晴れて気温が上がり、熱中症の被害も12人出ました（防災白書）。神奈川県平塚市の海の近くの保育園は、海面が変わるおそれがあるという知らせの段階で、人数の確かめと荷物の用意を始め、警報が出てすぐ屋上へ逃げたこと、電車が止まる中で保護者が迎えに来たことを、お知らせに書いています。",q:"夏の避難は、逃げたあとの暑さとのたたかいになります。高い所で何時間も待つとき、日かげ・水・ぼうしはありますか。警報になる前に、何を始めておきますか。",src:[["https://www.jma.go.jp/jma/press/2507/30a/202507301010.html", "気象庁の報道発表（2025年7月30日）"], ["https://www.bousai.go.jp/kaigirep/hakusho/r08/honbun/1b_3s_02_01.html", "令和8年版 防災白書"], ["https://www.monmon-hoikuen.ed.jp/news/20250804/5502/", "保育園のお知らせ（2025年8月4日）"]]},{d:"2026年7月28日（火）16時27分",t:"令和8年熊本地震",b:"熊本県の宇城市と氷川町で震度7を観測しました。平日の夕方、子どもが園にいる時間でした。こども家庭庁のまとめ（8月3日時点）では、熊本県内の182の施設から建物の被害・停電・断水の報告があり、その施設で、けがをした人はいませんでした。震度6強の揺れを受けたあるこども園は、全員を保護者に引き渡したあと5日間休み、午前だけの保育から、少しずつ時間をのばして再開したことを書いています。",q:"夕方に大きく揺れたら、引き渡しは夜まで続きます。そのあと、園をいつ・どこまで開けるかを、だれが決めて、保護者にどう知らせますか。水が出ない・電気がつかない園で、何時間なら子どもを預かれますか。",src:[["https://www.jma.go.jp/jma/press/2607/28d/202607282030.html", "気象庁の報道発表（2026年7月28日）"], ["https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/5d057b74-547a-42ef-a756-47d622945484/6ade68c9/20260803_policies_others_36.pdf", "こども家庭庁の被害状況（第22報）"], ["https://yachiwakodomoen.com/sukusuku-diary/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6/13762", "こども園のお知らせ（2026年8月10日）"]]}],
+  rei:[['高知県の手引きでは','水遊び中の回で、子どもを水の中から出して安全を確かめ、バスタオルや毛布で体を冷やさないようにして逃げる、としています。','D1'],
+   ['東京都の幼稚園の計画例では','7月に水遊び中の訓練を入れています。プールからすぐに出る、ビーチサンダルや靴をはく、バスタオルをはおる、の3つを子どもが経験します。同じ月に、保護者への引き渡しも行います。','H'],
+   ['足利市の年間計画では','7月の地震の回に、「プールあそび中にも訓練をする」と書きそえています。','E']],
+  an:[{n:'水遊び中に揺れた回',sou:'地震',set:'プールで水遊びをしているときに揺れた',ba:8,shi:1,add:['shoka'],nerai:'水から出す・はき物をはく・体をふく、の順番を確かめる',time:'10:30'}]},
+ 8:{t:'人が少ない日、昼寝の時間に起きたら',lead:'夏休みをとる職員が多い月です。いつもとちがう組み合わせの日に動けるかを確かめます。',
+  ki:['8月は、クラスを合わせて過ごす日や、いつもとちがう職員の組み合わせで保育をする日があります。指示を出す人がいない日に、だれが代わるかを確かめるのに向いた月です。',
+   '昼寝の時間が長い季節です。昼寝中の訓練では、起こし方と、はき物の用意を見ておきます。',
+   '台風が日本に近づく数は、8月と9月がいちばん多くなっています（<a href="https://www.data.jma.go.jp/yoho/typhoon/statistics/average/average.html" target="_blank" rel="noopener">気象庁の平年値</a>）。前の日のうちに、保護者へ何を知らせるかも確かめておきます。'],
+  sai:[{d:"2024年8月8日（木）16時43分ごろ",t:"日向灘の地震と「南海トラフ地震臨時情報（巨大地震注意）」",b:"日向灘でマグニチュード7.1の地震が起き、その日のうちに「巨大地震注意」の情報が出ました。国は8月15日まで1週間、いつもより地震に気をつけるよう呼びかけました。",q:"「注意」の情報が出た1週間、園は開けたままで、何を変えますか。海の近くへの散歩、プール、お泊まりの行事をどうするか。備えてある物と、保護者の連絡先を、その日のうちに確かめられますか。",src:[["https://www.data.jma.go.jp/eew/data/nteq/rinji/202408081915_rinji.html", "気象庁 南海トラフ地震臨時情報"], ["https://www.jma.go.jp/jma/press/2408/15a/202408151800.html", "呼びかけの終了について"]]},{d:"2026年8月13日（木）夕方から",t:"令和8年8月千葉豪雨",b:"夕方から線状降水帯がかかり、千葉市では、8月ひと月分の雨の3倍をこえる360ミリ超の雨が降りました。13日の19時30分から14日の5時15分まで、大雨の特別警報が出ました。",q:"夕方から急に強まる雨は、お迎えの時間と重なります。保護者が迎えに来られないとき、延長保育の子をどこで、何時まで預かりますか。泊まることになったときの食べ物と寝る場所はありますか。",src:[["https://www.bousai.go.jp/updates/r8chiba_ooame/pdf/260909_1200.pdf", "内閣府の被害状況（2026年9月9日）"]]}],
+  rei:[['足利市の年間計画では','8月は、台風が近づいた想定です。急ぐときに、すぐ家庭へ連絡できるようにしておく、と書いています。9月の昼寝中の火事の回では、おどろかせないようにすばやく起こすこと、目ざめの悪い子に声をかけること、外に出るときの靴の用意をあげています。','E'],
+   ['佐倉保育園の安全計画では','8月は、昼寝中に近くの家で火事が起きた想定です。あわてて飛び出さず、様子を確かめてから動きます。','N'],
+   ['高知県の手引きでは','昼寝中の回で、保育室のまん中に子どもを集め、ふとんや毛布で頭や体を守ります。起こされてきげんが悪くなる子には、声をかけて安心させます。','D1']],
+  an:[{n:'昼寝中の回',sou:'火事',set:'昼寝中に、事務室から火が出た',ba:1,shi:1,add:['shoka','tsuho'],nerai:'昼寝中の子を起こして、はき物を持って連れ出す',time:'13:30'},
+   {n:'台風が近づく回',sou:'大雨・川の水があふれる',set:'台風が近づき、午後から大雨の予報が出た',ba:0,shi:1,add:['shoka','renraku','fuzai'],nerai:'早めのお迎えを決めて、保護者に知らせるまでを通して行う',time:'10:00'}]},
+ 9:{t:'保護者に引き渡すところまで、通してやってみる',lead:'9月1日は防災の日です。逃げるところで終わらず、保護者に子どもを渡すまでを確かめます。',
+  ki:['地域の訓練や、保護者が参加する訓練を入れやすい月です。',
+   '大きな地震のあとは、電車が止まり、迎えが夜になることがあります。迎えに来た人をどう確かめるか、迎えが来ない子をどこで待たせるかを、実際に動いて見ます。',
+   '保護者への連絡も、この月に本当に送ってみると、届かない家庭が分かります。'],
+  sai:[{d:"2024年9月21日（土）",t:"能登の大雨",b:"1月の地震で大きな被害を受けた石川県の能登に、昼前から線状降水帯がかかり、大雨の特別警報が出ました。3日間の雨は多い所で500ミリをこえ、石川県が管理する28の川があふれました。",q:"地震のあとは、避難場所や道が、前と同じように使えるとはかぎりません。大きな災害のあとに、逃げる先と道を歩き直していますか。土曜日の少ない人数で大雨になったら、だれが動き出しを決めますか。",src:[["https://www.bousai.go.jp/kaigirep/hakusho/r07/honbun/t1_1s_02_00.html", "令和7年版 防災白書"]]}],
+  rei:[['高知県の手引きでは','9月1日の回は、地域の防災訓練に参加し、地域の人と一緒に安全な場所へ逃げます。保護者にも参加を呼びかけます。','D1'],
+   ['東京都の幼稚園の計画例では','引き渡しの回で、子どもは帰りの支度をして、迎えが来るまで先生と一緒に待ちます。先生は、手遊びなどをして、子どもが落ち着いて待てるようにします。','H'],
+   ['高知県の事例集では','ある保育所は、坂道の避難道を、小さい子を連れて上がるのがむずかしいため、同じ場所へ逃げる小学校と一緒に訓練をしています。小学生が4・5歳の子の手を引いて逃げます。','D2']],
+  an:[{n:'引き渡しまで通す回',sou:'地震',set:'大きな揺れのあと、電車が止まった',ba:0,shi:0,add:['shoka','hiki','renraku'],nerai:'保護者に引き渡すまでを、通して行う',time:'10:30'}]},
+ 10:{t:'消防署の人に見てもらう',lead:'過ごしやすい季節です。通報・消火・避難を通して行い、外の目で見てもらいます。',
+  ki:['春から半年がたち、子どもも職員も動きに慣れてきます。慣れたころに消防署の人に見てもらうと、自分たちでは気づかない所を教えてもらえます。',
+   '消防署に来てもらうには、前もって日にちの相談が要ります。訓練の前に消防署へ知らせる決まりもあるので、あわせて連絡します。',
+   '運動会など、保護者や地域の人が園に集まる行事のある月です。人が多い日に起きたらどうするかも、職員で話しておきます。'],
+  sai:[],
+  rei:[['佐倉保育園の安全計画では','10月は、消防署の指導による総合の訓練です。通報・避難・消火を通して行い、消防署の人から講評を受けます。','N'],
+   ['足利市の年間計画では','10月は強い地震の想定で、園の外の、地域の避難所まで移ります。消防署に来てもらう総合の訓練は、12月に置いています。','E'],
+   ['高知県の手引きでは','10月の回に、起震車で揺れを体験する内容を入れています（年長の子と職員）。','D1']],
+  an:[{n:'通報・消火・避難を通す回',sou:'火事',set:'となりの建物から火が出た',ba:0,shi:1,add:['shoka','tsuho','shobo'],nerai:'通報・消火・避難を通して行い、消防署の人に見てもらう',time:'10:00'}]},
+ 11:{t:'夕方、暗くなってから起きたら',lead:'日が短くなる月です。延長保育の時間は、外が暗く、職員も少なくなっています。',
+  ki:['11月になると、夕方のお迎えの時間には外が暗くなります。暗い中で子どもの顔と人数を確かめられるか、足もとを照らす物がどこにあるかを見ておきます。',
+   '夕方は、担任がもう帰っていて、ちがうクラスの子を一緒に見ている時間です。その時間にいる職員だけで動けるかを確かめます。',
+   '11月5日は「津波防災の日」です。秋の全国火災予防運動も、この月にあります（2026年は11月9日から15日。<a href="https://www.fdma.go.jp/laws/tutatsu/items/2026_09_07_yobo1.pdf" target="_blank" rel="noopener">消防庁の通知</a>）。'],
+  sai:[],
+  rei:[['佐倉保育園の安全計画では','11月は、遅番の保育の時間に地震が起きた想定です。担任でない職員の指示を聞いて逃げること、暗い中での安全の確かめと、人数と名前の確かめ方を見直しています。','N'],
+   ['高知県の手引きでは','延長保育・預かり保育の時間（17時30分）の回を入れています。年齢のちがう子が少人数でいる時間なので、少ない職員での役割の分け方を確かめておきます。','D1'],
+   ['東京都の幼稚園の計画例では','地震・火事に停電を合わせた回があります。先生は懐中電灯を使って、逃げやすくしたり、子どもを安心させたりします。','H']],
+  an:[{n:'夕方の少ない人数の回',sou:'地震',set:'夕方、大きく揺れて停電した',ba:4,shi:1,add:['shoka','fuzai'],nerai:'夕方にいる職員だけで、暗い中でも人数を確かめる',time:'17:30'}]},
+ 12:{t:'暖房を使う季節の火事と、寒い日の避難',lead:'火を使う季節です。寒い日に外で待つことになったときの備えも、この月に確かめます。',
+  ki:['暖房を使う季節です。建物の火事は、1年のうち12月がいちばん多くなっています（<a href="https://www.fdma.go.jp/publication/hakusho/r7/chapter1/section1/para1/69235.html" target="_blank" rel="noopener">令和7年版 消防白書</a>）。火が出る場所を、調理室だけでなく、保育室の暖房のまわりにも置いてみます。火元が変わると、使える逃げ道が変わります。',
+   '冬は、上着を着ずに外へ出ると、長く待てません。上着や毛布をどう持ち出すか、寒い日にどこで待つかを決めておきます。0〜2歳の子は体が冷えやすいので、先に考えます。'],
+  sai:[{d:"2025年12月8日（月）23時15分ごろ",t:"青森県東方沖の地震と「後発地震注意情報」",b:"青森県の八戸市で震度6強を観測し、23時23分に、北海道・青森県・岩手県の太平洋側に津波警報が出ました。夜中の2時には「北海道・三陸沖後発地震注意情報」が出て、国は12月16日まで1週間、地震への備えをもう一度確かめるよう呼びかけました。",q:"夜中に大きく揺れたら、朝、園を開けるかどうかを、だれが、何時までに決めて、保護者にどう知らせますか。冬の夜や朝に外へ逃げるとき、上着と毛布はすぐ持ち出せますか。",src:[["https://www.jma.go.jp/jma/press/2512/09a/202512090115.html", "気象庁の報道発表（2025年12月9日）"], ["https://www.jma.go.jp/jma/press/2512/09b/nceq202512090200.html", "後発地震注意情報について"], ["https://www.jma.go.jp/jma/press/2512/16b/202512161030.html", "呼びかけの終了について"]]}],
+  rei:[['足利市の年間計画では','12月に、消防署の指導を受ける総合の訓練を置いています。暖房のまわりでの遊びや火遊びについて、子どもにしっかり伝える月にしています。','E'],
+   ['佐倉保育園の安全計画では','1月は漏電の火事を想定し、第2の避難場所まで移ります。子どもが「いろいろな火事があること」を知る回です。','N'],
+   ['東京都の幼稚園の計画例では','1月の火事の回で、知らせずに行い、小学校の校庭まで移る「二次避難」をします。','H']],
+  an:[{n:'暖房のまわりから火が出た回',sou:'火事',set:'保育室の暖房のまわりから火が出た',ba:0,shi:1,add:['shoka','dai2'],nerai:'いつもとちがう逃げ道を使い、上着を持って第2の避難場所まで移る',time:'10:00'}]},
+ 1:{t:'知らせずに行って、ふだんの力を見る',lead:'訓練に慣れてきた時期です。前もって知らせない回を入れて、本当に動けるかを確かめます。',
+  ki:['春から何度も訓練をして、子どもも職員も流れを覚えています。覚えた流れどおりに進む訓練は、うまくいったように見えます。知らせずに行うと、本当に動けるかが分かります。',
+   '子どもが来はじめる朝の時間は、職員がまだそろっていません。その時間に起きたら、だれが指示を出すかを考えておきます。',
+   '知らせない回は、子どもがこわがることがあります。終わったあとに「練習だったよ」と伝え、できたことをほめる時間をとります。'],
+  sai:[{d:"2024年1月1日（月・元日）16時10分",t:"令和6年能登半島地震",b:"石川県の志賀町で震度7を観測しました。元日の夕方でした。",q:"園が休みの日や、職員がばらばらの場所にいる時間に起きたら、職員どうしでどう連絡をとりますか。休み明けに園を開けるかどうかを、だれが、いつ決めますか。訓練の日に、職員への連絡を本当に送ってみると、届かない人が分かります。",src:[["https://www.jma.go.jp/jma/press/2401/01c/202401012130.html", "気象庁の報道発表（2024年1月1日）"]]}],
+  rei:[['足利市の年間計画では','1月と3月は、前もって知らせない回です。1月は火事の想定で、風の向きによって集まる場所が変わることを、職員が頭に置いて指示します。','E'],
+   ['東京都の幼稚園の計画例では','11月・1月・3月を、知らせない回にしています。2月には、園長など管理職がいない想定も入れています。','H'],
+   ['高知県の事例集では','ある園は、訓練を重ねるうちに年長のクラスが慣れて、気がゆるんだ時期がありました。知らせない訓練を入れて、気持ちを引きしめる工夫をしています。','D2']],
+  an:[{n:'朝、職員がそろう前の回',sou:'地震',set:'朝の受け入れの時間に、大きく揺れた',ba:3,shi:2,add:['shoka','fuzai'],nerai:'指示を出す人がいないとき、いる職員の中で代わりの人が指示を出す',time:'08:15'},
+   {n:'食事中の回',sou:'地震',set:'食事中に大きく揺れた',ba:2,shi:2,add:['shoka'],nerai:'知らされていなくても、合図で動けるかを確かめる',time:'11:40'}]},
+ 2:{t:'いつもとちがう場面で、少ない人数で',lead:'1年でいちばん寒い時期です。少ない人数の日や、園から離れる場面で動けるかを見ます。',
+  ki:['土曜日や、職員が休んで人数の少ない日は、いつもの役割の分け方が使えません。少ない人数で、だれが何をするかを確かめます。',
+   '雪や氷で、いつもの避難の道が使えない地域があります。雪の日に園庭や外の階段を使えるかを、冬のうちに歩いて見ておきます。',
+   '園の中の火事だけでなく、近くの建物の火事で、園から離れる場合も考えておきます。'],
+  sai:[{d:"2025年2月26日（水）13時2分に通報",t:"岩手県大船渡市の林野火災",b:"平日の昼すぎに起きた山の火事が、かわいた空気と強い風で広がり、約3,370ヘクタールが焼けました。避難指示は、いちばん多いときで1,896世帯・4,596人に出ました。火が広がるおそれがなくなったのは3月9日、すっかり消えたのは4月7日です。",q:"園の中から火が出なくても、近くの火事で、園ごと離れることがあります。昼寝の時間に避難指示が出たら、どこまで移り、どこで保護者に渡しますか。何日も園に戻れないときの連絡先も、決めておきます。",src:[["https://www.fdma.go.jp/publication/hakusho/r7/report1/69202.html", "令和7年版 消防白書"]]}],
+  rei:[['佐倉保育園の安全計画では','2月は、近くの家で火事が起きた想定です。近くで火事が起きたときの逃げ方を知る回にしています。','N'],
+   ['東京都の幼稚園の計画例では','2月は、預かり保育の時間の回です。担任でない先生の指示や放送を聞いて動きます。園長などがいない想定の回も、この月に入れています。','H'],
+   ['足利市の年間計画では','2月の回で、訓練の目的と方法をもう一度確かめ、「マンネリ」にならないようにする、と書いています。','E']],
+  an:[{n:'近くの火事で園から離れる回',sou:'火事',set:'近くの建物から火が出て、けむりが流れてきた',ba:0,shi:1,add:['shoka','dai2','renraku'],nerai:'園から離れて、第2の避難場所まで移る。保護者へ知らせる',time:'10:00'},
+   {n:'土曜日の回',sou:'地震',set:'土曜日の保育中に揺れた',ba:5,shi:2,add:['shoka'],nerai:'少ない人数での役割の分け方を確かめる',time:'10:00'}]},
+ 3:{t:'1年を振り返り、次の年度へ渡す',lead:'3月11日は、東日本大震災が起きた日です。1年の訓練でできるようになったことを確かめ、新しい年度へ引きつぎます。',
+  ki:['3月は、年度の終わりです。4月には、子どもも職員も入れかわります。この1年の「次に直すこと」のうち、まだ直せていないものを拾い、次の年度の計画に入れます。',
+   '年長の子は、もうすぐ小学校へ行きます。自分で考えて身を守ることを、最後の訓練で確かめます。'],
+  sai:[],
+  rei:[['宮城県名取市の閖上保育所では（石川県の指針案が紹介）','海から400メートルほどの所にあった保育所です。東日本大震災の津波で建物は流されましたが、職員10人と子ども54人は、地震から24分で、2キロメートル離れた中学校まで全員が逃げました。ふだんから、職員と打ち合わせをしない訓練や、責任者がいない想定の訓練をしていました。逃げ道は、職員が自分で運転して、全部たしかめていました。','G'],
+   ['東京都の幼稚園の計画例では','3月は知らせない回です。東日本大震災のことを子どもに伝え、自分の身を自分で守ることの大切さを知る回にしています。','H'],
+   ['高知県の事例集では','訓練のあと、その日のうちに反省と課題を書きとめ、やり方を変えたときは、もう一度訓練をして確かめる園があります。','D2']],
+  an:[{n:'園の外で揺れた回',sou:'地震',set:'散歩の帰り道で揺れた',ba:7,shi:2,add:['shoka'],nerai:'園の外で、近くの安全な場所に集まる',time:'10:30'},
+   {n:'打ち合わせなしで、逃げる先まで行く回',sou:'地震と津波',set:'大きな揺れのあと、大津波警報が出た',ba:0,shi:2,add:['shoka','dai2','fuzai'],nerai:'打ち合わせなしで、逃げる先まで全員で移る',time:'10:00'}]}
+};
+const hkyN=m=>+m.slice(5,7);
+const hkyA=(u,x)=>`<a href="${u}" target="_blank" rel="noopener">${x}</a>`;
+const hkyFixed=m=>{const r=HK.recs[m];return !!(r&&(r.pOk||r.dOk));};
+/* 一覧に出す読み物の月：今月の計画がまだなら今月。決まっていれば、次の月（次の月も決まっていれば今月） */
+function hkyPick(M,now){if(!M.includes(now))return '';if(!hkyFixed(now))return now;const nx=M[M.indexOf(now)+1];return nx&&!hkyFixed(nx)?nx:now;}
+function hkYbox(M,now){const m=hkyPick(M,now),y=m&&HKY[hkyN(m)];if(!y)return '';
+ return `<div class="box hkbox hkyb"><p class="hkykick">${hkMn(m)}の訓練を考える読み物</p><p class="hkyt">${y.t}</p><p class="muted" style="margin:0 0 10px">${y.lead}</p><button type="button" class="btn sm" onclick="go(hkV({v:'yomi',m:'${m}'}))">読み物を開く</button></div>`;}
+function hkYlink(m){const y=HKY[hkyN(m)];if(!y)return '';
+ return `<div class="hkyl"><span class="muted">${hkMn(m)}に合う訓練と、ほかの園の例をまとめています。</span><button type="button" class="btn sm ghost" onclick="go(hkV({v:'yomi',m:'${m}'}))">${hkMn(m)}の読み物を開く</button></div>`;}
+/* 読み物の案を、その月の計画に入れる。決まっている月は入れかえない */
+function hkUse(m,i){const y=HKY[hkyN(m)],a=y&&y.an[i];if(!a)return;if(hkyFixed(m)){go(hkV({m,s:1}));return;}
+ const r=HK.recs[m]||(HK.recs[m]={});Object.assign(r,{sou:a.sou,set:a.set,ba:HKBA[a.ba],shi:HKSHI[a.shi],add:a.add.slice(),nerai:a.nerai});if(!r.time)r.time=a.time;
+ saveHk();go(hkV({m,s:1}));toast('読み物の内容を入れました。おこなう日を決めてください');}
+function hkYomi(m){const n=hkyN(m),y=HKY[n];if(!y)return `<div class="qhead"><button type="button" class="btn ghost sm" onclick="go(hkV())">← 訓練の一覧へ</button></div><p>この月の読み物は、まだありません。</p>`;
+ const fixed=hkyFixed(m),r=HK.recs[m],part=!fixed&&r&&r.sou;const fy=n>=4?+m.slice(0,4):+m.slice(0,4)-1;
+ const src=k=>`<p class="muted sm">出典：${hkyA(HKYS[k][1],HKYS[k][0])}</p>`;
+ return `<div class="qhead"><button type="button" class="btn ghost sm" onclick="go(hkV())">← 訓練の一覧へ</button></div>
+ <p class="hkykick">${n}月の訓練を考える</p><h1 style="margin-top:0">${y.t}</h1><p class="muted">${y.lead}</p>
+ <div class="box hkbox hky"><h2 class="h2s">この時期に気をつけたいこと</h2>${y.ki.map(p=>`<p>${p}</p>`).join('')}</div>
+ ${y.sai.length?`<div class="box hkbox hky"><h2 class="h2s">近ごろ、この時期に起きた災害から</h2>${y.sai.map(s=>`<div class="hkyi"><p class="hkyd">${s.d}</p><p class="hkyw">${s.t}</p><p>${s.b}</p><p class="hkyq"><b>園で考えたいこと</b>　${s.q}</p><p class="muted sm">出典：${s.src.map(([u,x])=>hkyA(u,x)).join('／')}</p></div>`).join('')}</div>`:''}
+ <div class="box hkbox hky"><h2 class="h2s">ほかの園や自治体では</h2>${y.rei.map(([w,b,k])=>`<div class="hkyi"><p class="hkyw">${w}</p><p>${b}</p>${src(k)}</div>`).join('')}</div>
+ <div class="box hkbox hky"><h2 class="h2s">${n}月におすすめの訓練</h2>
+  ${fixed?`<p>${n}月の計画は、もう決まっています。下の案は、次の年の参考にしてください。</p><div class="row" style="margin:0 0 6px"><button type="button" class="btn sm" onclick="go(hkV({m:'${m}',s:1}))">${n}月の計画を見る</button></div>`:`<p class="muted">園に合うものを選ぶと、${n}月の計画に入ります。入れたあとで、自由に直せます。${part?'いま入れてある想定は、選んだ案に入れかわります。':''}</p>`}
+  ${y.an.map((a,i)=>`<div class="hkya"><p class="hkyn">${y.an.length>1?`案${i+1}　`:''}${a.n}</p><dl class="hkk"><dt>想定</dt><dd>${a.sou}（${a.set}）</dd><dt>場面</dt><dd>${HKBA[a.ba]}</dd><dt>前もって知らせるか</dt><dd>${HKSHI[a.shi]}</dd><dt>あわせてすること</dt><dd>${a.add.map(k=>HKADDN[k]).join('、')}</dd><dt>ねらい</dt><dd>${a.nerai}</dd></dl>${fixed?'':`<div class="row" style="margin:10px 0 0"><button type="button" class="btn ${i?'':'pri'}" onclick="hkUse('${m}',${i})">この内容で${n}月の計画を立てる</button></div>`}</div>`).join('')}</div>
+ <div class="box hkbox"><h2 class="h2s">ほかの月の読み物</h2><div class="chips" role="group" aria-label="月をえらぶ">${hkMonths(fy).map(x=>`<button type="button" class="chip${x===m?' on':''}" aria-pressed="${x===m}" onclick="go(hkV({v:'yomi',m:'${x}'}))">${hkMn(x)}</button>`).join('')}</div></div>
+ <p class="muted sm" style="margin-top:12px">この読み物は、仮の文です（監修前）。資料と出来事は、2026年12月に確かめました。ほかの園や自治体の例は、公開されている資料をもとに、短くまとめたものです。</p>`;}
 
 /*AD_DEMO_BEGIN*/
 /* ===== 広告・買い物の見本（2026-12-01 「このプロトタイプにどんな表現ができるかを試してみたい」）=====
@@ -4855,7 +5286,7 @@ function adLabPage(){return `<div class="qhead"><button type="button" class="btn
  <div class="box adsw"><b>見本を画面に出す</b><div class="seg" role="group" aria-label="見本を画面に出す"><button type="button" class="${AD_ON?'on':''}" aria-pressed="${AD_ON}" onclick="adToggle(true)">出す</button><button type="button" class="${AD_ON?'':'on'}" aria-pressed="${!AD_ON}" onclick="adToggle(false)">出さない</button></div><span class="muted sm">「出さない」にすると、広告のない、もとの画面とくらべられます。</span></div>
  <div class="adlist">${AD_LIST.map(([k,t,w,d,f,b])=>`<div class="box adli"><span class="adk">見本 ${k}</span><b>${esc(t)}</b><dl><dt>出る場所</dt><dd>${esc(w)}</dd><dt>見せ方</dt><dd>${esc(d)}</dd></dl><button type="button" class="btn" onclick="${f}"${AD_ON?'':' disabled'}>${esc(b)}</button></div>`).join('')}</div>
  <h2 class="h2s" style="margin-top:22px">広告を出していない場所（案）</h2>
- <ul class="adno"><li>「いざというとき」の画面</li><li>計画書と、その印刷</li><li>質問に答えている途中の画面（見本 A の買い物の入口は、備蓄のリストにだけ出ます）</li><li>カード「保険と、お金の備え」</li><li>訓練の画面</li></ul>
+ <ul class="adno"><li>「いざというとき」の画面</li><li>計画書と、その印刷</li><li>質問に答えている途中の画面（見本 A の買い物の入口は、備蓄のリストにだけ出ます）</li><li>カード「保険と、お金の備え」</li><li>研修・訓練の画面</li></ul>
  <h2 class="h2s" style="margin-top:22px">まだ作っていない見せ方</h2>
  <ul class="adno"><li>ぼうさい先生（相談）の答えの中で、物・サービスをしょうかいする</li><li>園の場所や人数に合わせて、広告を出し分ける</li><li>メールや LINE のお知らせの中に入れる広告</li><li>買い物のあと、届いた数を備蓄のリストに自動で入れる</li></ul>`;}
 {const _s=setpage;setpage=function(){const h=_s();const k='<button class="scene" onclick="lg(false);go({p:\'login\'})">';const i=h.indexOf(k);if(i<0)return h;
