@@ -915,6 +915,64 @@ td .tcalc{padding:8px 4px}
 .risu-hero{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0 auto}
 .risu-hero img{width:150px;height:auto;border-radius:22px;background:#FCEAD2;display:block}
 .risu-hero p{margin:0;font-weight:700;color:var(--sub);font-size:.9rem}
+
+/* ===== 色：そなえリスのキャラクターシートの5色を、画面の基本の色にする（2026-12-03 「この資料のカラーをベースカラーにできたりします？」） =====
+   シートの色     くり色 #C8702F／クリーム #FBE6C8／ヘルメット黄 #F5C33B／あんぜん緑 #5BA36B／こげ茶 #3A2A20
+   そのまま使う所 くり色＝ロゴの「リス」・進みぐあいの帯／クリーム＝えらんだ所・解説の地／ヘルメット黄＝相談のボタン・「新しい」の印・お題のカードの帯／こげ茶＝文字
+   濃くして使う所 文字とボタンは白地で読めるように濃くした（明るさの比 4.5 以上）
+                  くり色 → #A2531D（白地 5.5・クリーム地 4.6。シートの小見出しの文字色 #8A4B1E と同じ向き）
+                  あんぜん緑 → #367749（白地 5.4・うすい緑の地 4.7）
+                  ヘルメット黄 → 線 #DDA216／文字 #86610A（白地 5.6）
+   地の色         シートの台紙の色 #FEF9F3
+   変えていない色 赤（いざというとき・注意）、「あとで」の黄色い地と線、地図の中の色（浸水・津波・高潮）、LINE の見本
+   地図の印       「園の位置」の印は、前のオレンジからくり色にした（組み立てのスクリプトで置きかえ）
+   暗い画面       同じ5色の向きで、暗い地で読める明るさにした */
+:root{
+  --bg:#FEF9F3; --paper:#ffffff; --ink:#3A2A20; --sub:#6F5F52; --line:#ECDDC8;
+  --main:#A2531D; --main-ink:#ffffff; --main-soft:#FBE6C8; --main-line:#E2B48E; --main-tint:rgba(162,83,29,.12); --main-ink-line:rgba(255,255,255,.6);
+  --kuri:#C8702F;
+  --accent:#DDA216; --accent-fill:#F5C33B; --accent-ink:#3A2A20; --accent-soft:#FFF5D9; --accent-text:#86610A;
+  --done:#367749; --done-soft:#E6F3E8; --done-line:#A5D0AE;
+  --later:#86610A;
+  --focus:#A2531D; --shadow:rgba(138,75,30,.10); --fab-shadow:rgba(160,110,10,.35);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17120E; --paper:#221B16; --ink:#F0E6DA; --sub:#BDAEA0; --line:#45382E;
+  --main:#E9A066; --main-ink:#24140A; --main-soft:#3A281B; --main-line:#7A5233; --main-tint:rgba(233,160,102,.16); --main-ink-line:rgba(36,20,10,.45);
+  --kuri:#E08A4A;
+  --accent:#F5C33B; --accent-fill:#F5C33B; --accent-ink:#2A1E08; --accent-soft:#3B3014; --accent-text:#F5C33B;
+  --done:#7FC58F; --done-soft:#1B3823; --done-line:#3B7A4B;
+  --later:#f0c26a;
+  --focus:#E9A066; --shadow:rgba(0,0,0,.35); --fab-shadow:rgba(0,0,0,.45);
+}}
+:root[data-theme="dark"]{
+  --bg:#17120E; --paper:#221B16; --ink:#F0E6DA; --sub:#BDAEA0; --line:#45382E;
+  --main:#E9A066; --main-ink:#24140A; --main-soft:#3A281B; --main-line:#7A5233; --main-tint:rgba(233,160,102,.16); --main-ink-line:rgba(36,20,10,.45);
+  --kuri:#E08A4A;
+  --accent:#F5C33B; --accent-fill:#F5C33B; --accent-ink:#2A1E08; --accent-soft:#3B3014; --accent-text:#F5C33B;
+  --done:#7FC58F; --done-soft:#1B3823; --done-line:#3B7A4B;
+  --later:#f0c26a;
+  --focus:#E9A066; --shadow:rgba(0,0,0,.35); --fab-shadow:rgba(0,0,0,.45);
+}
+/* 前の青・オレンジが直に書かれていた所を、色の名前に置きかえる */
+.field input:focus,.kbtn,#chat .in textarea,.tchip{border-color:var(--main-line)}
+.meter i{background:linear-gradient(90deg,var(--kuri),var(--accent-fill))}
+.fg-hit:hover rect,.fg-hit:focus-visible rect{fill:var(--main-tint)}
+/* ロゴ：「そなえ」はこげ茶、「リス」はくり色（シートの題字と小見出しの組み合わせ） */
+.logo{color:var(--ink)}
+.logo span{color:var(--kuri)}
+/* ヘルメット黄の地には、こげ茶の文字をのせる（白い文字はのせない） */
+#fab{background:var(--accent-fill);color:var(--accent-ink);box-shadow:0 6px 20px var(--fab-shadow)}
+.ytag .new,.pin.k-c,.ptype.k-c i{background:var(--accent-fill)}
+.dc-band{background:var(--accent-fill);color:var(--accent-ink)}
+.dc-band .dc-no{color:var(--accent-ink)}
+/* 黄色の文字は白地で読めないので、濃くした色にする */
+.scene .when,.dc-no,.dc-l,.tl .then b{color:var(--accent-text)}
+/* 相談の見出しの帯と、色の地にのる文字は、地の色に合わせた文字色にする（暗い画面で白い文字が読みにくかった） */
+#chat .ch-h{color:var(--main-ink)}
+#chat .ch-h small{color:var(--main-ink)!important}
+#chat .ch-x{border-color:var(--main-ink-line)!important;color:var(--main-ink)}
+.ysrc a:hover,.tp-in a:hover,.dw a:hover{color:var(--main-ink)}
 </style>
 </head>
 <body>
@@ -2615,7 +2673,7 @@ function auditpage(){const total=CARDS.length,dn=doneCount(),lv=lastVer(),D=chan
  <p class="muted sm" style="margin-top:14px">監査で見る項目・書類は、市や県ごとに違います。この画面は目安です（園の市の資料で確かめてください）。</p>`;}
 /* ホームページ用のバッジ */
 function badgeSvg(){const lv=lastVer();const first=VER[0];const nm=A.en_name||'（園名）';const f=d=>d?d.slice(0,7).replace('-','年')+'月':'';
- return `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="104" viewBox="0 0 300 104" role="img" aria-label="${esc(nm)} 業務継続計画（BCP）作成 ${esc(f(first.date))}・最終見直し ${esc(f(lv.date))}"><rect x="1" y="1" width="298" height="102" rx="14" fill="#ffffff" stroke="#2F86B8" stroke-width="2"/><rect x="1" y="1" width="74" height="102" rx="14" fill="#2F86B8"/><rect x="60" y="1" width="15" height="102" fill="#2F86B8"/><text x="38" y="48" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#fff">BCP</text><text x="38" y="72" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">作成済み</text><text x="90" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#3f4a52">${esc(nm.length>14?nm.slice(0,14)+'…':nm)}</text><text x="90" y="54" font-family="sans-serif" font-size="12" fill="#3f4a52">業務継続計画 作成　${esc(f(first.date))}</text><text x="90" y="74" font-family="sans-serif" font-size="12" fill="#3f4a52">最終見直し　${esc(f(lv.date))}（第${lv.n}版）</text><text x="90" y="94" font-family="sans-serif" font-size="10" fill="#7d8d96">そなえリスで作成</text></svg>`;}
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="104" viewBox="0 0 300 104" role="img" aria-label="${esc(nm)} 業務継続計画（BCP）作成 ${esc(f(first.date))}・最終見直し ${esc(f(lv.date))}"><rect x="1" y="1" width="298" height="102" rx="14" fill="#ffffff" stroke="#A2531D" stroke-width="2"/><rect x="1" y="1" width="74" height="102" rx="14" fill="#A2531D"/><rect x="60" y="1" width="15" height="102" fill="#A2531D"/><text x="38" y="48" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#fff">BCP</text><text x="38" y="72" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">作成済み</text><text x="90" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#3A2A20">${esc(nm.length>14?nm.slice(0,14)+'…':nm)}</text><text x="90" y="54" font-family="sans-serif" font-size="12" fill="#3A2A20">業務継続計画 作成　${esc(f(first.date))}</text><text x="90" y="74" font-family="sans-serif" font-size="12" fill="#3A2A20">最終見直し　${esc(f(lv.date))}（第${lv.n}版）</text><text x="90" y="94" font-family="sans-serif" font-size="10" fill="#6F5F52">そなえリスで作成</text></svg>`;}
 function badgepage(){const lv=lastVer();
  const head=`<div class="qhead"><button class="btn ghost sm" onclick="go({p:'set'})">← 設定へ</button></div><h1>ホームページ用のバッジ</h1><p class="muted">BCP を作った日と、最後に見直した日を、園のホームページに出せます。保護者に「災害のときの備えがある園」だと伝わります。</p>`;
  if(!lv)return head+`<div class="box"><p class="flag">▲ バッジは、計画書を版にすると出せます（作成日・見直し日は版の日付を使います）。</p><button class="btn pri" onclick="go({p:'plan',v:'ver',mk:1})">第1版にする</button></div>`;
@@ -4624,9 +4682,9 @@ function hzMapSVG(view,uid,all){const m=HZMAP,v=m&&m[view];if(!v)return '';const
   if(on('tsunami')&&v.tsunami)s+=`<path d="${v.tsunami}" fill="#4F86D9" opacity=".42" fill-rule="evenodd"/>`;
   if(on('tide')&&v.high_tide)s+=`<path d="${v.high_tide}" fill="none" stroke="#168C84" stroke-width="2.5" stroke-dasharray="7 4" fill-rule="evenodd"/>`;
   if(on('landslide')&&v.landslide){if(v.landslide.warn)s+=`<path d="${v.landslide.warn}" fill="#F5D400" opacity=".55" stroke="#B89B00" stroke-width="1" fill-rule="evenodd"/>`;if(v.landslide.special)s+=`<path d="${v.landslide.special}" fill="#E04040" opacity=".6" stroke="#9E1F1F" stroke-width="1" fill-rule="evenodd"/>`;}
- }else if(v.near_box){const b=v.near_box;s+=`<rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" fill="rgba(244,158,76,.12)" stroke="#F49E4C" stroke-width="2" stroke-dasharray="6 4"/>`;}
+ }else if(v.near_box){const b=v.near_box;s+=`<rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" fill="rgba(200,112,47,.12)" stroke="#C8702F" stroke-width="2" stroke-dasharray="6 4"/>`;}
  (v.shelters||[]).forEach((p,i)=>{s+=`<g><title>${i+1}：${esc(p.name)}（約${(p.dist_m/1000).toFixed(1)}km${hzFlags(p)}）</title><circle cx="${p.x}" cy="${p.y}" r="${11*k}" fill="#1f8a5b" stroke="#fff" stroke-width="2.5"/><text x="${p.x}" y="${p.y+4.5*k}" font-size="${12.5*k}" font-weight="700" text-anchor="middle" fill="#fff">${i+1}</text></g>`;});
- s+=`<g><title>園の位置（住所から求めた目安）</title><circle cx="${cx}" cy="${cy}" r="${13*k}" fill="#F49E4C" stroke="#fff" stroke-width="3"/><text x="${cx}" y="${cy+4.5*k}" font-size="${12.5*k}" font-weight="700" text-anchor="middle" fill="#fff">園</text></g>`;
+ s+=`<g><title>園の位置（住所から求めた目安）</title><circle cx="${cx}" cy="${cy}" r="${13*k}" fill="#C8702F" stroke="#fff" stroke-width="3"/><text x="${cx}" y="${cy+4.5*k}" font-size="${12.5*k}" font-weight="700" text-anchor="middle" fill="#fff">園</text></g>`;
  const unit=view==='near'?100:1000,px=unit/v.mpp,bh=24*k;s+=`<rect x="12" y="${H-10-bh}" width="${px+20}" height="${bh}" rx="5" fill="rgba(255,255,255,.9)"/><path d="M22 ${H-16}h${px}M22 ${H-21}v10M${22+px} ${H-21}v10" stroke="#3f4a52" stroke-width="2" fill="none"/><text x="${22+px/2}" y="${H-22}" font-size="${11*k}" text-anchor="middle" fill="#3f4a52" font-weight="700">${unit>=1000?'1km':'100m'}</text>`;
  s+=`<rect x="${W-10-40*k}" y="10" width="${40*k}" height="${24*k}" rx="5" fill="rgba(255,255,255,.9)"/><text x="${W-10-20*k}" y="${10+17*k}" font-size="${12*k}" text-anchor="middle" fill="#3f4a52" font-weight="700">北 ↑</text></g></svg>`;return s;}
 function hzMapLegend(view,st){const m=HZMAP,v=m&&m[view];if(!v)return '';const a=[];
@@ -4636,8 +4694,8 @@ function hzMapLegend(view,st){const m=HZMAP,v=m&&m[view];if(!v)return '';const a
   if(v.landslide&&(v.landslide.warn||v.landslide.special))a.push('<span><i class="hzc" style="background:#F5D400"></i>土砂災害警戒区域</span><span><i class="hzc" style="background:#E04040"></i>土砂災害特別警戒区域</span>');else none.push('土砂災害');
   if(v.high_tide)a.push('<span><i class="hzc" style="background:#fff;border:2px dashed #168C84"></i>高潮の浸水の想定</span>');else none.push('高潮');
   if(none.length)a.push(`<span class="muted">${none.join('・')}：この範囲に国のデータなし</span>`);}
- else a.push('<span><i class="hzc" style="background:rgba(244,158,76,.2);border:2px dashed #F49E4C"></i>「園のまわり」の地図の範囲</span><span class="muted">広い範囲の地図には、区域の色は出ません（試作）</span>');
- let h=`<div class="lg"><span><span class="num" style="background:#F49E4C">園</span>園の位置</span>${a.join('')}</div>`;
+ else a.push('<span><i class="hzc" style="background:rgba(200,112,47,.2);border:2px dashed #C8702F"></i>「園のまわり」の地図の範囲</span><span class="muted">広い範囲の地図には、区域の色は出ません（試作）</span>');
+ let h=`<div class="lg"><span><span class="num" style="background:#C8702F">園</span>園の位置</span>${a.join('')}</div>`;
  if(v.shelters&&v.shelters.length)h+=`<ol aria-label="地図の中の指定緊急避難場所">${v.shelters.map((p,i)=>`<li><span class="num">${i+1}</span>${esc(p.name)}（約${(p.dist_m/1000).toFixed(1)}km${hzFlags(p)}）</li>`).join('')}</ol>`;
  else if(view==='near')h+=`<div class="lg muted">この範囲に指定緊急避難場所はありません。${st?'位置は、カード「立地とハザード」の質問のページで、地図を「避難場所まで（広い範囲）」に切りかえるとわかります。':'「避難場所まで（広い範囲）」に切りかえると、位置がわかります。'}</div>`;
  return h;}
